@@ -1219,6 +1219,149 @@ html[data-theme="dark"] #pages-container [style*="color:#1a1a1a"] { color:var(--
 html[data-theme="dark"] #pages-container [style*="color:#4a6080"], html[data-theme="dark"] #pages-container [style*="color:#5a6a9a"],
 html[data-theme="dark"] #pages-container [style*="color:#666"], html[data-theme="dark"] #pages-container [style*="color:#555"] { color:var(--mid-text) !important; }
 html[data-theme="dark"] #pages-container [style*="color:#7a1e1e"], html[data-theme="dark"] #pages-container [style*="color:#c0392b"] { color:#f19a8e !important; }
+/* V1.8 contrast to 4.5:1 */
+:root { --moss:#3a7155; --mid-text:#52667c; --light-text:#4d6178; }
+html:not([data-theme="dark"]) .ev-ok { color:#2f6b4d !important; }
+html[data-theme="dark"] .ev-ok { color:#7fcfa3 !important; }
+html[data-theme="dark"] .ev-bad { color:#f19a8e !important; }
+html:not([data-theme="dark"]) #pages-container [style*="color:#4a8a6a"], html:not([data-theme="dark"]) #pages-container [style*="color: #4a8a6a"], html:not([data-theme="dark"]) #pages-container [style*="color: rgb(74, 138, 106)"] { color:#2f6b4d !important; }
+html[data-theme="dark"] #pages-container [style*="color:#4a8a6a"], html[data-theme="dark"] #pages-container [style*="color: #4a8a6a"], html[data-theme="dark"] #pages-container [style*="color: rgb(74, 138, 106)"] { color:#7fcfa3 !important; }
+html:not([data-theme="dark"]) #pages-container [style*="color:#c9a84c"], html:not([data-theme="dark"]) #pages-container [style*="color: #c9a84c"], html:not([data-theme="dark"]) #pages-container [style*="color: rgb(201, 168, 76)"] { color:#7a5c0f !important; }
+html[data-theme="dark"] #pages-container [style*="color:#c9a84c"], html[data-theme="dark"] #pages-container [style*="color: #c9a84c"], html[data-theme="dark"] #pages-container [style*="color: rgb(201, 168, 76)"] { color:#e3c26a !important; }
+html:not([data-theme="dark"]) #pages-container [style*="color:#5ab5a0"], html:not([data-theme="dark"]) #pages-container [style*="color: #5ab5a0"], html:not([data-theme="dark"]) #pages-container [style*="color: rgb(90, 181, 160)"] { color:#22705e !important; }
+html[data-theme="dark"] #pages-container [style*="color:#5ab5a0"], html[data-theme="dark"] #pages-container [style*="color: #5ab5a0"], html[data-theme="dark"] #pages-container [style*="color: rgb(90, 181, 160)"] { color:#7fd8c4 !important; }
+html:not([data-theme="dark"]) #pages-container [style*="color:#d4916e"], html:not([data-theme="dark"]) #pages-container [style*="color: #d4916e"], html:not([data-theme="dark"]) #pages-container [style*="color: rgb(212, 145, 110)"] { color:#94502c !important; }
+html[data-theme="dark"] #pages-container [style*="color:#d4916e"], html[data-theme="dark"] #pages-container [style*="color: #d4916e"], html[data-theme="dark"] #pages-container [style*="color: rgb(212, 145, 110)"] { color:#f0b08f !important; }
+html[data-theme="dark"] { --moss:#7fcfa3; }
+.ss-ntag { font-size:0.65rem; font-weight:600; text-transform:uppercase; letter-spacing:0.08em; border-radius:10px; padding:0.1rem 0.45rem; border:1px solid; }
+.ss-ntag-food { background:#e3f4ea; color:#1f6b45; border-color:#3db87a66; }
+.ss-ntag-tannin { background:#e5f1fa; color:#245a8a; border-color:#4a9fd466; }
+.ss-ntag-biofilm { background:#f7f0dc; color:#6e5413; border-color:#c8a84b66; }
+.ss-ntag-wild { background:#f2e9f5; color:#6d3584; border-color:#9b59b666; }
+.ss-ntag-other { background:#eee; color:#444; border-color:#bbb; }
+html[data-theme="dark"] .ss-ntag-food { background:#163a2a; color:#9fe6bf; }
+html[data-theme="dark"] .ss-ntag-tannin { background:#173552; color:#a9d3f3; }
+html[data-theme="dark"] .ss-ntag-biofilm { background:#3a3216; color:#ecd38c; }
+html[data-theme="dark"] .ss-ntag-wild { background:#3a2547; color:#e0bdf0; }
+html[data-theme="dark"] .ss-ntag-other { background:#2a3340; color:#d0d8e2; }
+html:not([data-theme="dark"]) .trbl-crossrefs-label, html:not([data-theme="dark"]) .faq-chevron, html:not([data-theme="dark"]) .param-badge-acc { color:#2a5298; }
+html[data-theme="dark"] .ev-ideal { color:#8cc2f0; }
+html[data-theme="dark"] .zero-param-name, html[data-theme="dark"] .zero-param-note { color:#f3b1a8; }
+html[data-theme="dark"] .zero-param-value { color:#f19a8e; }
+html[data-theme="dark"] .tool-result { background:rgba(126,192,232,0.08) !important; }
+.ss-quiz-side { color:#e8c868; }
+.ss-shelf-side { color:var(--cerulean-lt); }
+.nav-item .nav-icon { color:#ffffff; }
+.tag-ghost { color:#2f6b4d; }
+html[data-theme="dark"] .tag-ghost { color:#7fe0ad; }
+/* ══ BT KIT (V1.8): quiz levels, water test log, photo check ══ */
+.bt-sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+.bt-btn { margin:0.2rem 0.3rem 0.2rem 0; }
+.bt-btn-plain { background:none; border:1px solid var(--border); border-radius:8px; padding:0.4rem 0.7rem; font:inherit; font-size:0.8rem; color:var(--link); cursor:pointer; min-height:36px; }
+.bt-btn-plain:hover { background:var(--cerulean-pale); }
+.bt-qz, .bt-tl, .bt-pc { margin:1rem 0 1.5rem; color:var(--blue-deep); }
+.bt-qz-head { display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; background:var(--white); border:1px solid var(--border); border-radius:12px; padding:0.9rem 1rem; margin-bottom:0.8rem; }
+.bt-qz-kicker { font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--mid-text); }
+.bt-qz-prog { font-family:'Lora',serif; font-size:1.1rem; font-weight:600; }
+.bt-qz-medals { display:flex; gap:0.25rem; color:var(--mid-text); }
+.bt-qz-titlepick, .bt-qz-name { display:block; font-size:0.82rem; margin-top:0.35rem; color:var(--mid-text); }
+.bt-qz-titlepick select, .bt-qz-name input { font:inherit; padding:0.3rem 0.5rem; border:1px solid var(--border); border-radius:6px; background:var(--white); color:var(--blue-deep); margin-left:0.3rem; }
+.bt-qz-note { font-size:0.82rem; color:var(--mid-text); margin-top:0.3rem; }
+.bt-qz-levels { display:grid; gap:0.55rem; }
+.bt-qz-level { display:flex; align-items:center; gap:0.75rem; background:var(--white); border:1px solid var(--border); border-radius:12px; padding:0.7rem 0.9rem; flex-wrap:wrap; }
+.bt-qz-level.locked { opacity:0.72; }
+.bt-qz-level.passed { border-color:rgba(74,138,106,0.45); }
+.bt-qz-lnum { width:2rem; height:2rem; border-radius:50%; background:var(--cerulean-pale); display:flex; align-items:center; justify-content:center; font-weight:700; flex-shrink:0; }
+.bt-qz-lbody { flex:1; min-width:12rem; }
+.bt-qz-lname { font-weight:600; font-family:'Lora',serif; }
+.bt-qz-diff { font-family:'DM Sans',sans-serif; font-size:0.7rem; font-weight:600; padding:0.1rem 0.45rem; border-radius:20px; background:var(--cerulean-pale); color:var(--blue-deep); margin-left:0.3rem; vertical-align:middle; }
+.bt-qz-lmeta { font-size:0.8rem; color:var(--mid-text); margin-top:0.15rem; }
+.bt-qz-cert-box { background:var(--gold-pale); border:1px solid rgba(201,168,76,0.4); border-radius:12px; padding:0.9rem 1rem; margin-top:0.8rem; }
+.bt-qz-cert-box p { margin:0.3rem 0 0.5rem; font-size:0.88rem; }
+.bt-qz-foot { margin-top:0.8rem; }
+.bt-qz-top { display:flex; justify-content:space-between; gap:0.6rem; flex-wrap:wrap; font-size:0.8rem; color:var(--mid-text); margin-bottom:0.5rem; }
+.bt-qz-q { font-family:'Lora',serif; font-size:1.08rem; font-weight:600; margin:0.4rem 0 0.8rem; outline:none; }
+.bt-qz-opts { display:grid; gap:0.45rem; }
+.bt-qz-opt { text-align:left; font:inherit; font-size:0.9rem; padding:0.7rem 0.85rem; border-radius:10px; border:1px solid var(--border); background:var(--white); color:var(--blue-deep); cursor:pointer; min-height:44px; }
+.bt-qz-opt:hover:not([disabled]) { border-color:var(--cerulean); background:var(--cerulean-pale); }
+.bt-qz-opt.right { border-color:#2f7a52; background:rgba(74,138,106,0.14); }
+.bt-qz-opt.wrong { border-color:#b0413e; background:rgba(176,65,62,0.1); }
+.bt-qz-opt[disabled] { cursor:default; color:var(--blue-deep); }
+.bt-qz-why { margin-top:0.7rem; padding:0.7rem 0.85rem; border-radius:10px; font-size:0.88rem; background:var(--cerulean-pale); }
+.bt-qz-why a { color:var(--link); }
+.bt-qz-actions { margin-top:0.8rem; display:flex; flex-wrap:wrap; gap:0.4rem; align-items:center; }
+.bt-qz-result { text-align:center; background:var(--white); border:1px solid var(--border); border-radius:14px; padding:1.2rem; }
+.bt-qz-result .bt-qz-actions { justify-content:center; }
+.bt-qz-score { font-family:'Lora',serif; font-size:2rem; font-weight:700; }
+.bt-qz-missed { text-align:left; margin-top:1rem; }
+.bt-qz-miss { border-top:1px solid var(--border-soft); padding:0.55rem 0; font-size:0.86rem; }
+.bt-qz-mq { font-weight:600; }
+.bt-qz-cert { display:none; }
+.bt-cert { font-family:'Lora',serif; text-align:center; border:6px double #c9a84c; padding:2.5rem 2rem; color:#0a1828; background:#fff; }
+.bt-cert-app { font-family:'DM Sans',sans-serif; letter-spacing:0.12em; text-transform:uppercase; font-size:0.8rem; color:#2a5298; }
+.bt-cert-h { font-size:2rem; font-weight:700; margin:0.6rem 0 1rem; }
+.bt-cert-p { font-size:0.95rem; margin:0.4rem 0; }
+.bt-cert-name { font-size:1.8rem; font-style:italic; margin:0.5rem 0; }
+.bt-cert-title { font-size:1.3rem; font-weight:700; color:#8a6410; margin:0.4rem 0 1rem; }
+.bt-cert-medals { display:flex; justify-content:center; gap:1rem; margin:1rem 0; }
+.bt-cert-l { font-family:'DM Sans',sans-serif; font-size:0.7rem; }
+@media print {
+  body.bt-printing-cert > *:not(#bt-print-cert) { display:none !important; }
+  body.bt-printing-cert #bt-print-cert { display:block !important; }
+  body.bt-printing-cert { display:block !important; background:#fff !important; }
+}
+.bt-tl-pick { margin-bottom:0.6rem; }
+.bt-tl-form { background:var(--white); border:1px solid var(--border); border-radius:12px; padding:0.9rem 1rem; }
+.bt-tl-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(7.5rem, 1fr)); gap:0.55rem; margin-bottom:0.7rem; }
+.bt-tl-grid label { display:flex; flex-direction:column; font-size:0.76rem; font-weight:600; color:var(--mid-text); gap:0.2rem; }
+.bt-tl-grid input { font:inherit; font-size:0.9rem; padding:0.45rem 0.5rem; border:1px solid var(--border); border-radius:6px; background:var(--sand); color:var(--blue-deep); min-height:40px; }
+.bt-tl-wide { grid-column:1 / -1; }
+.bt-unit { font-weight:400; }
+.bt-tl-msg { font-size:0.82rem; color:var(--mid-text); }
+.bt-tl-warn { margin:0.9rem 0; display:grid; gap:0.4rem; }
+.bt-tl-w { padding:0.6rem 0.8rem; border-radius:10px; font-size:0.86rem; background:var(--gold-pale); border:1px solid rgba(201,168,76,0.4); }
+.bt-tl-w.info { background:var(--cerulean-pale); border-color:var(--border); }
+.bt-tl-w.ok { background:var(--moss-pale); border-color:rgba(74,138,106,0.3); }
+.bt-tl-charts { display:grid; grid-template-columns:repeat(auto-fill, minmax(15rem, 1fr)); gap:0.6rem; margin:0.8rem 0; }
+.bt-tl-chart { background:var(--white); border:1px solid var(--border); border-radius:10px; padding:0.5rem 0.6rem; margin:0; }
+.bt-tl-chart figcaption { font-size:0.8rem; font-weight:600; display:flex; justify-content:space-between; }
+.bt-tl-chart figcaption span { font-weight:400; color:var(--mid-text); }
+.bt-tl-chart svg { width:100%; height:auto; display:block; margin-top:0.3rem; }
+.bt-band { fill:rgba(74,138,106,0.16); }
+.bt-line { fill:none; stroke:var(--sapphire); stroke-width:2; }
+html[data-theme="dark"] .bt-line { stroke:#7ec0e8; }
+.bt-dot { fill:var(--sapphire); }
+html[data-theme="dark"] .bt-dot { fill:#7ec0e8; }
+.bt-tl-tablewrap { overflow-x:auto; margin:0.6rem 0; position:relative; max-width:100%; }
+.bt-tl-table td, .bt-tl-table th, .bt-pc-table td, .bt-pc-table th { white-space:nowrap; }
+.bt-bad { color:#b0413e; font-weight:700; }
+html[data-theme="dark"] .bt-bad { color:#f19a8e; }
+.bt-pc-bar { display:flex; flex-wrap:wrap; align-items:center; gap:0.4rem; margin-bottom:0.6rem; }
+.bt-pc-msg { font-size:0.82rem; color:var(--mid-text); }
+.bt-pc-picks { font-size:0.86rem; background:var(--white); border:1px solid var(--border); border-radius:10px; padding:0.6rem 0.8rem; }
+.bt-pc-hint { font-size:0.78rem; color:var(--mid-text); margin-top:0.25rem; }
+.bt-pc-thumb { width:56px; height:42px; object-fit:cover; border-radius:6px; display:block; }
+.bt-pc-none, .bt-pc-sci { font-size:0.75rem; color:var(--mid-text); }
+.bt-pc-table td.bt-pc-src { white-space:normal; min-width:12rem; font-size:0.78rem; }
+.bt-pc-table td { vertical-align:middle; }
+.bt-pc-findrow td { white-space:normal !important; }
+.bt-pc-grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(11rem, 1fr)); gap:0.6rem; }
+.bt-pc-cand { margin:0; background:var(--white); border:1px solid var(--border); border-radius:10px; padding:0.4rem; font-size:0.72rem; }
+.bt-pc-cand img { width:100%; height:8rem; object-fit:cover; border-radius:6px; display:block; margin-bottom:0.3rem; }
+.bt-pc-cand a { color:var(--link); }
+/* Shrimp Shelf V1.8 pages */
+.ss18-pill { display:inline-block; padding:0.15rem 0.55rem; border-radius:20px; font-size:0.75rem; font-weight:700; white-space:nowrap; }
+.ss18-bad { background:#f6d9d7; color:#7a1e1e; }
+.ss18-warn { background:#f7ecd0; color:#6b4b08; }
+.ss18-ok { background:#d8efe2; color:#1d5a3a; }
+html[data-theme="dark"] .ss18-bad { background:#4a1c1c; color:#ffc9c2; }
+html[data-theme="dark"] .ss18-warn { background:#3d3112; color:#f4dc9c; }
+html[data-theme="dark"] .ss18-ok { background:#163a2a; color:#b5ecd0; }
+.ss18-cite { font-size:0.75rem; color:var(--link); }
+.ss18-sources { margin:0.5rem 0 1.2rem 1.3rem; display:grid; gap:0.5rem; color:var(--blue-deep); }
+.ss18-sources a { color:var(--link); font-weight:600; }
+.ss18-src-note { font-size:0.8rem; color:var(--mid-text); }
+#ss18DoseResult { font-size:1rem; padding:0.6rem 0.85rem; margin:0.6rem 0 1rem; }
 </style>
 </head>
 <body>
@@ -1238,6 +1381,7 @@ html[data-theme="dark"] #pages-container [style*="color:#7a1e1e"], html[data-the
     <div class="ss-family-title">More from beneathtrees.org</div>
     <a href="https://beneathtrees.org/Microscopy_Guide/" target="_blank" rel="noopener" title="Tiny animals, protists and algae in pond water, moss and soil"><span aria-hidden="true">🦠</span>Microscopic Life Field Guide &#8599;</a>
     <a href="https://beneathtrees.org/Microscope_DB/" target="_blank" rel="noopener" title="Microscope makers, models and specifications"><span aria-hidden="true">🔬</span>MicroscopeDB &#8599;</a>
+    <a href="https://beneathtrees.org/Freshwater_Handbook/" target="_blank" rel="noopener" title="Freshwater aquariums from setup to troubleshooting"><span aria-hidden="true">🐠</span>The Freshwater Handbook &#8599;</a>
     <a href="https://beneathtrees.org/Living_Water/" target="_blank" rel="noopener" title="Walstad-style planted aquariums"><span aria-hidden="true">🌿</span>Living Water &#8599;</a>
     <a href="https://beneathtrees.org/Houseplant_Guide/" target="_blank" rel="noopener" title="Sourced care for 100 houseplants"><span aria-hidden="true">🪴</span>Houseplant Guide &#8599;</a>
     <a href="https://beneathtrees.org/Edible_Wild_Plants/" target="_blank" rel="noopener" title="Wild edibles with their dangerous look-alikes"><span aria-hidden="true">🫐</span>Edible Wild Plants &#8599;</a>
@@ -1356,6 +1500,15 @@ const PAGES = [
     type: 'health'
   },
   {
+    id: 'meds',
+    icon: '💊',
+    title: 'Medication Safety',
+    eyebrow: 'Before you dose anything',
+    heading: 'Medication Safety',
+    subtitle: 'Which treatments, ingredients and household products are safe in a shrimp tank, which are deadly, and why. No doses: the label rules.',
+    type: 'meds'
+  },
+  {
     id: 'compatibility',
     icon: '🤝',
     title: 'Compatibility',
@@ -1383,6 +1536,33 @@ const PAGES = [
     type: 'evaluator'
   },
   {
+    id: 'testlog',
+    icon: '📈',
+    title: 'Water Test Log',
+    eyebrow: 'My Tank',
+    heading: 'Water Test Log',
+    subtitle: 'Log GH, KH, TDS, pH, temperature and nitrate for each tank, see the trend, and get warnings about slow drifts.',
+    type: 'testlog'
+  },
+  {
+    id: 'dosing',
+    icon: '⚖️',
+    title: 'Dosing Calculator',
+    eyebrow: 'My Tank',
+    heading: 'Dosing Calculator',
+    subtitle: 'Remineralizer, KH buffer and conditioner doses for any water change, from each product\'s label.',
+    type: 'dosing'
+  },
+  {
+    id: 'quiz',
+    icon: '🏅',
+    title: 'Quiz Levels',
+    eyebrow: 'Test yourself',
+    heading: 'Quiz Levels',
+    subtitle: 'Five levels from first tank to master keeper, with medals, titles and a printable certificate.',
+    type: 'quiz'
+  },
+  {
     id: 'troubleshooting',
     icon: '🔧',
     title: 'Troubleshooting',
@@ -1399,6 +1579,24 @@ const PAGES = [
     heading: 'Glossary',
     subtitle: 'TDS, GH, KH, berried, shrimplet, saddle, oeuf, WRODs, and every other term you\'ll encounter in the shrimp hobby.',
     type: 'glossary'
+  },
+  {
+    id: 'help',
+    icon: '❓',
+    title: 'Help & FAQ',
+    eyebrow: 'Using this guide',
+    heading: 'Help &amp; FAQ',
+    subtitle: 'How the guide stores your data, works offline and shares cards, plus the Photo check for every species photo.',
+    type: 'help'
+  },
+  {
+    id: 'sources',
+    icon: '📚',
+    title: 'Sources',
+    eyebrow: 'Where the facts come from',
+    heading: 'Sources',
+    subtitle: 'The references checked for this guide\'s facts, medication table and dosing rates.',
+    type: 'sources'
   }
 ];
 </script>
@@ -1406,7 +1604,7 @@ const PAGES = [
 <script>
 'use strict';
 
-var APP_VERSION = 'V1.7';
+var APP_VERSION = 'V1.8';
 
 // Keyboard: Enter or Space on items marked data-kb (sidebar items, the Naturals box on Feeding).
 document.addEventListener('keydown', function (e) {
@@ -1449,9 +1647,9 @@ function buildBubbles(containerId, count) {
 function buildSidebar() {
   const nav = document.getElementById('sidebarNav');
   const sections = [
-    { label: 'Reference', ids: ['species','parameters','setup','plants','feeding','naturals','breeding','health','compatibility','gear'] },
-    { label: 'Tools',     ids: ['evaluator'] },
-    { label: 'Help',      ids: ['troubleshooting','glossary'] }
+    { label: 'Reference', ids: ['species','parameters','setup','plants','feeding','naturals','breeding','health','meds','compatibility','gear'] },
+    { label: 'Tools',     ids: ['evaluator','testlog','dosing','quiz'] },
+    { label: 'Help',      ids: ['troubleshooting','glossary','help','sources'] }
   ];
 
   nav.innerHTML = pageNavItem(PAGES[0], 0);
@@ -1495,6 +1693,7 @@ function navigateTo(id) {
   currentPageId = id;
   if (typeof ssCardSetHash === 'function') ssCardSetHash(id);
   setActiveNav(id);
+  if (typeof ss18OnPage === 'function') ss18OnPage(id);
   closeSidebar();
   window.scrollTo(0, 0);
   // Rebuild header bubbles for newly shown page
@@ -1563,7 +1762,7 @@ function renderWelcome() {
     '<h2 class="section-heading reveal">Which shrimp is right for you?</h2>' +
     '<div class="species-grid">' +
       '<div class="species-card reveal"><span class="species-emoji">🦐</span><div class="species-name">Neocaridina</div><div class="species-latin">Neocaridina davidi &amp; forms</div><span class="species-tag tag-neo">Beginner</span><p class="info-card-body" style="margin-top:0.6rem;font-size:0.8rem;">Hardy, colorful, and forgiving of imperfect water. The best starting point for any new shrimp keeper. Available in dozens of color forms from cherry red to deep sapphire blue.</p></div>' +
-      '<div class="species-card reveal"><span class="species-emoji">👻</span><div class="species-name">Ghost Shrimp</div><div class="species-latin">Palaemonetes paludosus</div><span class="species-tag tag-ghost">Easy</span><p class="info-card-body" style="margin-top:0.6rem;font-size:0.8rem;">Completely transparent, active, and inexpensive. Often sold as feeder shrimp but make fascinating display animals. Excellent cleaners and peaceful with most tank mates.</p></div>' +
+      '<div class="species-card reveal"><span class="species-emoji">👻</span><div class="species-name">Ghost Shrimp</div><div class="species-latin">Palaemon paludosus</div><span class="species-tag tag-ghost">Easy</span><p class="info-card-body" style="margin-top:0.6rem;font-size:0.8rem;">Completely transparent, active, and inexpensive. Often sold as feeder shrimp but make fascinating display animals. Excellent cleaners and peaceful with most tank mates.</p></div>' +
       '<div class="species-card reveal"><span class="species-emoji">🎋</span><div class="species-name">Bamboo Shrimp</div><div class="species-latin">Atyopsis moluccensis</div><span class="species-tag tag-bamboo">Intermediate</span><p class="info-card-body" style="margin-top:0.6rem;font-size:0.8rem;">Filter-feeders that fan particles from the water column. Require a mature, established tank with good flow. Striking and peaceful - a rewarding intermediate species.</p></div>' +
     '</div>' +
     '<h2 class="section-heading reveal">A note on substrates</h2>' +
@@ -1619,7 +1818,7 @@ function renderSetup() {
     '</div>' +
     '<h2 class="section-heading reveal">Tank size</h2>' +
     '<p class="prose reveal">Neocaridina can survive in tanks as small as 2.5 gallons, but <strong>5–10 gallons is the sweet spot</strong> for a beginner colony. Larger water volume means slower parameter swings - the single biggest cause of shrimp deaths is sudden chemistry change, and a bigger tank forgives the mistakes that would be fatal in a nano.</p>' +
-    '<div class="highlight-box gold reveal"><strong>Minimum recommendation:</strong> 5 gallons for Neocaridina. 10 gallons for Ghost Shrimp. 15–20 gallons for Bamboo/Vampire Shrimp, which need established flow and a mature ecosystem.</div>' +
+    '<div class="highlight-box gold reveal"><strong>Minimum recommendation:</strong> 5 gallons for Neocaridina. 10 gallons for Ghost Shrimp. 20 gallons for Bamboo/Vampire Shrimp, which need established flow and a mature ecosystem.</div>' +
     '<h2 class="section-heading reveal">Filtration</h2>' +
     '<p class="prose reveal">The sponge filter is the standard in shrimp keeping for good reason: biological filtration, gentle flow, and a safe grazing surface - with zero risk of sucking up shrimplets. Pair with an air pump sized for your tank volume.</p>' +
     '<div class="info-card reveal"><div class="info-card-title">Why not a hang-on-back or canister filter?</div><div class="info-card-body">HOB and canister filters pull shrimplets and juveniles into the impeller. If you use one, cover the intake with a pre-filter sponge. For most shrimp tanks, a dual sponge filter provides all the filtration you need at a fraction of the cost.</div></div>' +
@@ -1665,25 +1864,25 @@ function renderSpecies() {
 
     '<h2 class="section-heading reveal">Neocaridina: Care Parameters</h2>' +
     '<div class="stat-grid">' +
-      '<div class="stat-pill reveal"><div class="stat-pill-value">6.8–7.8</div><div class="stat-pill-label">pH range</div></div>' +
-      '<div class="stat-pill reveal"><div class="stat-pill-value">7–15</div><div class="stat-pill-label">GH (dGH)</div></div>' +
-      '<div class="stat-pill reveal"><div class="stat-pill-value">2–8</div><div class="stat-pill-label">KH (dKH)</div></div>' +
-      '<div class="stat-pill reveal"><div class="stat-pill-value">150–250</div><div class="stat-pill-label">TDS (ppm)</div></div>' +
-      '<div class="stat-pill reveal"><div class="stat-pill-value">65–78°F</div><div class="stat-pill-label">Temperature</div></div>' +
+      '<div class="stat-pill reveal"><div class="stat-pill-value">7.0–7.6</div><div class="stat-pill-label">pH (ideal)</div></div>' +
+      '<div class="stat-pill reveal"><div class="stat-pill-value">6–8</div><div class="stat-pill-label">GH (dGH, ideal)</div></div>' +
+      '<div class="stat-pill reveal"><div class="stat-pill-value">2–5</div><div class="stat-pill-label">KH (dKH, ideal)</div></div>' +
+      '<div class="stat-pill reveal"><div class="stat-pill-value">200–250</div><div class="stat-pill-label">TDS (ppm, ideal)</div></div>' +
+      '<div class="stat-pill reveal"><div class="stat-pill-value">68–74°F</div><div class="stat-pill-label">Temperature (ideal)</div></div>' +
       '<div class="stat-pill reveal"><div class="stat-pill-value">0 / 0</div><div class="stat-pill-label">Ammonia / Nitrite</div></div>' +
     '</div>' +
-    '<div class="highlight-box blue reveal"><strong>The golden rule:</strong> stability beats perfection. A tank that holds steady at pH 7.4 is far safer than one that swings between 7.0 and 7.8. Test your parameters weekly until you know your tank is stable, then monthly.</div>' +
+    '<div class="highlight-box blue reveal"><strong>The golden rule:</strong> stability beats perfection. A tank that holds steady at pH 7.4 is far safer than one that swings between 7.0 and 7.8. Test your parameters weekly until you know your tank is stable, then monthly. These are ideal ranges; the Water Parameters page shows the wider safe limits (pH 6.5–8.0, GH 4–12, KH 1–8, TDS 150–300 ppm, 65–78°F).</div>' +
 
     '<h2 class="section-heading reveal">Ghost Shrimp</h2>' +
-    '<p class="prose reveal"><em>Palaemonetes paludosus</em> - often sold in bulk as feeder shrimp, but kept in their own tank they are fascinating, active, and genuinely beautiful in a subtle way. Their completely transparent bodies let you watch organs, food traveling through the gut, and eggs developing in berried females.</p>' +
+    '<p class="prose reveal"><em>Palaemon paludosus</em> (formerly <em>Palaemonetes</em>) - often sold in bulk as feeder shrimp, but kept in their own tank they are fascinating, active, and genuinely beautiful in a subtle way. Their completely transparent bodies let you watch organs, food traveling through the gut, and eggs developing in berried females.</p>' +
     '<table class="data-table reveal"><thead><tr><th>Parameter</th><th>Ghost Shrimp</th><th>Notes</th></tr></thead><tbody>' +
       '<tr><td>pH</td><td>6.5–8.0</td><td>Tolerant of a wide range</td></tr>' +
       '<tr><td>Temperature</td><td>65–80°F</td><td>Hardy across a wide band</td></tr>' +
       '<tr><td>GH</td><td>3–15</td><td>Not highly sensitive</td></tr>' +
       '<tr><td>Tank size</td><td>10 gal min</td><td>More active and territorial than Neocaridina</td></tr>' +
-      '<tr><td>Max size</td><td>1.5 in</td><td>Larger than Neocaridina; predatory toward very small tank mates</td></tr>' +
+      '<tr><td>Max size</td><td>About 1–2 in</td><td>Larger than Neocaridina; predatory toward very small tank mates</td></tr>' +
     '</tbody></table>' +
-    '<div class="info-card reveal"><div class="info-card-title">Ghost Shrimp &amp; breeding</div><div class="info-card-body">Ghost Shrimp will breed in freshwater but larvae require brackish water to survive - making colony expansion in a standard freshwater tank nearly impossible. This is actually useful if you want a display tank without population explosions. Females carry eggs for 3–4 weeks; larvae typically die within days in pure freshwater.</div></div>' +
+    '<div class="info-card reveal"><div class="info-card-title">Ghost Shrimp &amp; breeding</div><div class="info-card-body">Ghost Shrimp breed in freshwater, and unlike many Palaemon relatives their larvae develop in freshwater too. The larvae are tiny free-swimmers that need very fine food (infusoria, green water) and are eaten or sucked into filters in a community tank, so few survive unless you move the berried female to a bare, sponge-filtered tank. That makes population explosions unlikely in a display tank. Females carry eggs for a few weeks before they hatch.</div></div>' +
 
     '<h2 class="section-heading reveal">Bamboo / Vampire Shrimp</h2>' +
     '<p class="prose reveal"><em>Atyopsis moluccensis</em> (Bamboo) and <em>Atya gabonensis</em> (Vampire/African) are fan-feeders - they extend feathery fans into the current to catch suspended particles. This feeding behavior makes them unique and captivating to watch, but also means they have very specific care requirements compared to grazing shrimp.</p>' +
@@ -1713,7 +1912,7 @@ function renderPlants() {
       '<tr><td><strong>Christmas Moss</strong></td><td>Medium</td><td>Attached to wood or rock</td><td>Fern-like fronds; tidier appearance than Java.</td></tr>' +
       '<tr><td><strong>Flame Moss</strong></td><td>Slow</td><td>Foreground accent, stones</td><td>Upright spiralling growth; striking and unusual.</td></tr>' +
       '<tr><td><strong>Taiwan Moss</strong></td><td>Medium</td><td>Carpets, walls</td><td>Dense and fine-textured; excellent shrimplet refuge.</td></tr>' +
-      '<tr><td><strong>Subwassertang</strong></td><td>Medium</td><td>Free-floating or attached</td><td>Not true moss - a liverwort. Lobed, bright green fronds that shrimp love to pick through.</td></tr>' +
+      '<tr><td><strong>Subwassertang</strong></td><td>Medium</td><td>Free-floating or attached</td><td>Not a true moss - the gametophyte (early growth stage) of a fern, Lomariopsis. Lobed, bright green fronds that shrimp love to pick through.</td></tr>' +
     '</tbody></table>' +
 
     '<h2 class="section-heading reveal">Stem &amp; Rosette Plants</h2>' +
@@ -1731,7 +1930,7 @@ function renderPlants() {
     '<h2 class="section-heading reveal">Floating Plants</h2>' +
     '<p class="prose reveal">Floaters are often overlooked but are among the most useful plants in a shrimp tank. They soften harsh surface light, provide dangling roots for grazing and refuge, and absorb nutrients directly from the water column - helping keep nitrates low between water changes.</p>' +
     '<div class="species-grid">' +
-      '<div class="species-card reveal"><span class="species-emoji">🌱</span><div class="species-name">Frogbit</div><div class="species-latin">Limnobium laevigatum</div><p class="info-card-body" style="margin-top:0.5rem;font-size:0.8rem;">Large round leaves, long dangling roots. One of the best shrimp floaters - roots become a biofilm-covered playground.</p></div>' +
+      '<div class="species-card reveal"><span class="species-emoji">🌱</span><div class="species-name">Frogbit</div><div class="species-latin">Hydrocharis laevigata</div><p class="info-card-body" style="margin-top:0.5rem;font-size:0.8rem;">Large round leaves, long dangling roots. One of the best shrimp floaters - roots become a biofilm-covered playground.</p></div>' +
       '<div class="species-card reveal"><span class="species-emoji">🌿</span><div class="species-name">Salvinia</div><div class="species-latin">Salvinia natans / minima</div><p class="info-card-body" style="margin-top:0.5rem;font-size:0.8rem;">Velvety textured leaves that trap micro-bubbles. Fast growing - thin regularly to maintain light penetration.</p></div>' +
       '<div class="species-card reveal"><span class="species-emoji">🟢</span><div class="species-name">Duckweed</div><div class="species-latin">Lemna minor</div><p class="info-card-body" style="margin-top:0.5rem;font-size:0.8rem;">The most nutrient-hungry floater - great for high-bioload tanks. Can become invasive; introduce intentionally.</p></div>' +
     '</div>' +
@@ -1803,12 +2002,8 @@ function renderNaturals() {
 
   function leafCard(emoji, name, latin, role, tags, body) {
     var tagHTML = tags.map(function(t) {
-      var col = t === 'Direct food' ? '#3db87a'
-              : t === 'Tannin source' ? '#4a9fd4'
-              : t === 'Biofilm' ? '#c8a84b'
-              : t === 'Wild harvest' ? '#9b59b6'
-              : '#888';
-      return '<span style="font-size:0.65rem;font-weight:600;text-transform:uppercase;letter-spacing:0.08em;background:' + col + '22;color:' + col + ';border:1px solid ' + col + '44;border-radius:10px;padding:0.1rem 0.45rem">' + t + '</span>';
+      var k = t === 'Direct food' ? 'food' : t === 'Tannin source' ? 'tannin' : t === 'Biofilm' ? 'biofilm' : t === 'Wild harvest' ? 'wild' : 'other';
+      return '<span class="ss-ntag ss-ntag-' + k + '">' + t + '</span>';
     }).join(' ');
     return '<div class="tool-card reveal" style="margin-bottom:1rem">' +
       '<div style="display:flex;align-items:flex-start;gap:0.85rem;flex-wrap:wrap">' +
@@ -1997,7 +2192,7 @@ function renderBreeding() {
       '<tr><td><strong>Sexual maturity</strong></td><td>Females develop a saddle; males are slightly smaller and slimmer. Females begin breeding cycle.</td><td>~3 months from hatching</td></tr>' +
     '</tbody></table>' +
 
-    '<div class="info-card reveal"><div class="info-card-title">Why aren\'t they breeding?</div><div class="info-card-body">The most common reasons: tank is too new (under 3 months), parameters are unstable, temperature is below 70°F, the colony is all-female or all-male, or the tank was recently treated with medication. A healthy, mixed, mature colony in stable water will breed without any prompting. If they still aren\'t after 3 months, check sex ratio - females are larger with a rounder belly and visible saddle; males are slim and smaller.</div></div>' +
+    '<div class="info-card reveal"><div class="info-card-title">Why aren\'t they breeding?</div><div class="info-card-body">The most common reasons: tank is too new (under 3 months), parameters are unstable, temperature is below 68°F, the colony is all-female or all-male, or the tank was recently treated with medication. A healthy, mixed, mature colony in stable water will breed without any prompting. If they still aren\'t after 3 months, check sex ratio - females are larger with a rounder belly and visible saddle; males are slim and smaller.</div></div>' +
 
     '<h2 class="section-heading reveal">Caring for shrimplets</h2>' +
     '<p class="prose reveal">Shrimplets are miniature adults from birth and need no special care beyond what the colony already gets. The most important things: <strong>no predators</strong> (even small fish will eat shrimplets), <strong>no strong intake flow</strong> (cover filter intakes with sponge), and <strong>fine food</strong> - powdered foods and biofilm are easier to eat than large wafers at 1–2mm.</p>' +
@@ -2083,8 +2278,8 @@ function renderBreeding() {
     '</ul>' +
 
     '<h2 class="section-heading reveal">Ghost &amp; Bamboo Shrimp breeding</h2>' +
-    '<div class="info-card reveal"><div class="info-card-title">Ghost Shrimp</div><div class="info-card-body">Females carry eggs for 3–4 weeks. Larvae hatch as zooplankton and require brackish water (SG 1.005–1.010) to develop - they die within days in freshwater. Captive breeding in a standard tank is not practical. This is a feature for display tanks where you want a stable, non-exploding population.</div></div>' +
-    '<div class="info-card reveal"><div class="info-card-title">Bamboo / Vampire Shrimp</div><div class="info-card-body">Rarely breed in captivity - larvae require estuarine conditions and specific planktonic food. Almost all Bamboo Shrimp in the hobby are wild-caught. Treat each one as irreplaceable and focus on longevity (3–5 years in good conditions) rather than breeding.</div></div>' +
+    '<div class="info-card reveal"><div class="info-card-title">Ghost Shrimp</div><div class="info-card-body">Females carry eggs for a few weeks. Larvae hatch as tiny free-swimming zooplankton and develop in freshwater, but they need very fine food and a bare, sponge-filtered tank with no adults - they die within days in freshwater. Captive breeding in a standard tank is not practical. This is a feature for display tanks where you want a stable, non-exploding population.</div></div>' +
+    '<div class="info-card reveal"><div class="info-card-title">Bamboo / Vampire Shrimp</div><div class="info-card-body">Rarely breed in captivity - larvae require estuarine conditions and specific planktonic food. Almost all Bamboo Shrimp in the hobby are wild-caught. Treat each one as irreplaceable and focus on longevity (about 2 years, sometimes longer, in good conditions) rather than breeding.</div></div>' +
 
   '</div>';
 }
@@ -2108,7 +2303,7 @@ function renderHealth() {
 
     '<h2 class="section-heading reveal">White Ring of Death (WROD)</h2>' +
     '<p class="prose reveal">The White Ring of Death is a failed molt where the shrimp cannot free itself from the old shell. A visible white ring appears around the junction between head and body - the shell has hardened in the wrong position, trapping the shrimp. It is almost always fatal once visible.</p>' +
-    '<div class="highlight-box gold reveal"><strong>Causes of WROD:</strong> Low GH (insufficient calcium/magnesium for shell formation), sudden parameter change during pre-molt, copper contamination, or unstable KH causing pH swings. The most preventable cause is low GH - keep GH above 6 dGH for Neocaridina and test it regularly.</div>' +
+    '<div class="highlight-box gold reveal"><strong>Causes of WROD:</strong> Low GH (insufficient calcium/magnesium for shell formation), sudden parameter change during pre-molt, copper contamination, or unstable KH causing pH swings. The most preventable cause is low GH - keep GH at 6–8 dGH for Neocaridina (never below 4) and test it regularly.</div>' +
     '<p class="prose reveal">If you see a WROD shrimp, do not attempt to help it shed by force - this almost always causes fatal injury. Ensure other shrimp cannot stress it, and monitor. Very rarely a shrimp will free itself from an early-stage WROD. More often it will not survive.</p>' +
 
     '<h2 class="section-heading reveal">Other common health issues</h2>' +
@@ -2116,7 +2311,7 @@ function renderHealth() {
       '<tr><td><strong>Sudden mass death</strong></td><td>Multiple shrimp dead within hours</td><td>Ammonia/nitrite spike, copper exposure, temperature shock</td><td>Test water immediately. 20% water change with dechlorinated water. Check for copper sources (medications, pipes, fertilizers).</td></tr>' +
       '<tr><td><strong>Gradual die-off</strong></td><td>1–2 deaths per week over several weeks</td><td>Unstable parameters, low GH, bacterial infection, old age</td><td>Test GH, KH, pH trend. Check for molt failures. Increase water change frequency temporarily.</td></tr>' +
       '<tr><td><strong>Lethargy / not eating</strong></td><td>Shrimp sits still, ignores food</td><td>Pre-molt (normal), or poor water quality</td><td>Test parameters. If parameters are fine and shrimp molts within a week, it was pre-molt behavior.</td></tr>' +
-      '<tr><td><strong>Milky / opaque body</strong></td><td>Shrimp body turns white or cloudy</td><td>Bacterial infection (Milky Disease), or pre-death stress response</td><td>Isolate affected shrimp. No reliable treatment - remove and euthanize humanely (clove oil) to prevent spread.</td></tr>' +
+      '<tr><td><strong>Milky / opaque body</strong></td><td>Shrimp body turns white or cloudy</td><td>Milky Disease (often a microsporidian parasite rather than bacteria), or pre-death stress response</td><td>Isolate affected shrimp. No reliable treatment - remove and euthanize humanely (clove oil) to prevent spread.</td></tr>' +
       '<tr><td><strong>Spinning / erratic swimming</strong></td><td>Shrimp swims in circles or corkscrews</td><td>Ammonia poisoning, copper, or neurological stress</td><td>Emergency 30% water change. Test immediately. Likely fatal if prolonged.</td></tr>' +
       '<tr><td><strong>Vorticella (fuzzy patches)</strong></td><td>White fuzzy tufts on shell or head</td><td>Vorticella protozoan - opportunistic in poor water</td><td>Salt dip (1 tsp non-iodized salt per liter for 30 seconds) or hydrogen peroxide dip. Improve water quality.</td></tr>' +
     '</tbody></table>' +
@@ -2165,8 +2360,8 @@ function renderCompatibility() {
     '<h2 class="section-heading reveal">Snail companions</h2>' +
     '<p class="prose reveal">Snails and shrimp are natural companions - they occupy different niches, eat different things, and benefit from each other\'s presence in a healthy ecosystem. Snails clean up missed food and algae; their grazing disturbs surfaces in ways that expose fresh biofilm for shrimp.</p>' +
     '<div class="species-grid">' +
-      '<div class="species-card reveal"><span class="species-emoji">🐌</span><div class="species-name">Nerite Snail</div><div class="species-latin">Neritina spp.</div><p class="info-card-body" style="margin-top:0.5rem;font-size:0.8rem;">Best algae eaters in the hobby. Cannot breed in freshwater - no population explosion risk. Leave white eggs on glass and hardscape that are harmless but not easily removed.</p></div>' +
-      '<div class="species-card reveal"><span class="species-emoji">🐌</span><div class="species-name">Mystery Snail</div><div class="species-latin">Pomacea bridgesii</div><p class="info-card-body" style="margin-top:0.5rem;font-size:0.8rem;">Large, peaceful, and good algae grazers. Lay eggs above the waterline - easy to control population. Will not harm shrimp of any size. Large individual appetite - see the stocking table below for how many is appropriate alongside shrimp.</p></div>' +
+      '<div class="species-card reveal"><span class="species-emoji">🐌</span><div class="species-name">Nerite Snail</div><div class="species-latin">Neritina and Vittina spp.</div><p class="info-card-body" style="margin-top:0.5rem;font-size:0.8rem;">Best algae eaters in the hobby. Cannot breed in freshwater - no population explosion risk. Leave white eggs on glass and hardscape that are harmless but not easily removed.</p></div>' +
+      '<div class="species-card reveal"><span class="species-emoji">🐌</span><div class="species-name">Mystery Snail</div><div class="species-latin">Pomacea diffusa</div><p class="info-card-body" style="margin-top:0.5rem;font-size:0.8rem;">Large, peaceful, and good algae grazers. Lay eggs above the waterline - easy to control population. Will not harm shrimp of any size. Large individual appetite - see the stocking table below for how many is appropriate alongside shrimp.</p></div>' +
       '<div class="species-card reveal"><span class="species-emoji">🐌</span><div class="species-name">Ramshorn Snail</div><div class="species-latin">Planorbidae</div><p class="info-card-body" style="margin-top:0.5rem;font-size:0.8rem;">Excellent biofilm and algae grazers. Breed readily - population can grow large in well-fed tanks. Generally welcome in shrimp tanks for their grazing contribution.</p></div>' +
       '<div class="species-card reveal"><span class="species-emoji">🐌</span><div class="species-name">Bladder Snail</div><div class="species-latin">Physidae (Physella acuta)</div><p class="info-card-body" style="margin-top:0.5rem;font-size:0.8rem;">Usually arrives as an uninvited hitchhiker on plants rather than a deliberate addition, and carries a "pest" reputation for good reason - it is the most prolific breeder of the common snails, self-fertilizing and capable of overrunning a tank within weeks. Completely harmless to shrimp and a genuinely useful biofilm and detritus grazer in modest numbers. Most keepers either tolerate a small population for its cleanup value or add an Assassin Snail (below) to keep it in check once it multiplies past a comfortable level.</p></div>' +
     '</div>' +
@@ -2181,7 +2376,7 @@ function renderCompatibility() {
     '</tbody></table>' +
     '<div class="highlight-box teal reveal"><strong>Already over this range?</strong> You don\'t need to rehome snails immediately - see "Adjusting feeding for a heavier snail population" on the Naturals &amp; Botanicals page for how to keep shrimp fed without simply removing snails.</div>' +
 
-    '<div class="info-card reveal"><div class="info-card-title">Assassin Snail as population control</div><div class="info-card-body">Assassin Snails (Clea helena) eat pest snails (bladder, Malaysian trumpet) but do not harm shrimp. A useful tool if ramshorn or bladder snail populations get out of hand. Keep only 1–2 per 10 gallons - they breed slowly but will eventually reduce pest snail populations significantly.</div></div>' +
+    '<div class="info-card reveal"><div class="info-card-title">Assassin Snail as population control</div><div class="info-card-body">Assassin Snails (Anentome helena) eat pest snails (bladder, Malaysian trumpet) but do not harm shrimp. A useful tool if ramshorn or bladder snail populations get out of hand. Keep only 1–2 per 10 gallons - they breed slowly but will eventually reduce pest snail populations significantly.</div></div>' +
 
     '<h2 class="section-heading reveal">Mixing Neocaridina color forms</h2>' +
     '<div class="highlight-box blue reveal"><strong>Do not mix Neocaridina color forms</strong> unless you are happy with brown offspring. All Neocaridina davidi color forms interbreed freely. Within 1–2 generations, a mixed tank will produce mostly wild-type brown shrimp as recessive genetics reassert. Keep one color form per tank to maintain color integrity.</div>' +
@@ -2282,7 +2477,7 @@ function renderGear() {
       'crystalpro shrimp minerals liquid') +
 
     gearCard('&#128167;', 'Seachem Prime', 'Dechlorinator &amp; conditioner',
-      'Neutralizes chlorine, chloramine, and ammonia from tap water in a single dose. A bottle lasts a long time relative to its cost since only a small amount is needed per gallon.',
+      'Removes chlorine and chloramine and detoxifies ammonia from tap water in a single dose. A bottle lasts a long time relative to its cost since only a small amount is needed per gallon.',
       'seachem prime') +
 
     '<h2 class="section-heading reveal">Filtration &amp; aeration</h2>' +
@@ -2312,10 +2507,10 @@ function renderGear() {
       'eheim jager heater') +
 
     '<h2 class="section-heading reveal">Substrate</h2>' +
-    '<p class="prose reveal">See the Tank Setup page for a full discussion of substrate choice. Active, buffering substrates are popular for Neocaridina but are not strictly required the way they are for demanding Caridina species.</p>' +
+    '<p class="prose reveal">See the Tank Setup page for a full discussion of substrate choice. Inert substrate is the recommended default for Neocaridina. Active, buffering soils lower pH and KH; they are made for soft-water Caridina and need extra care (and remineralizing) with Neocaridina.</p>' +
 
     gearCard('&#127794;', 'Fluval Plant and Shrimp Stratum', 'Porous volcanic soil substrate',
-      'A widely used substrate that supports plant root growth and beneficial bacteria colonization while providing newborn shrimp with shelter in its porous texture. A common default choice for planted shrimp tanks.',
+      'A widely used substrate that supports plant root growth and beneficial bacteria colonization while providing newborn shrimp with shelter in its porous texture. Caution: it lowers pH and is made for Caridina; with Neocaridina, watch pH and KH closely.',
       'fluval plant shrimp stratum') +
 
     gearCard('&#127794;', 'Aqua Soil Substrate', 'Buffering, low-ammonia soil option',
@@ -2444,7 +2639,7 @@ function renderTroubleshooting() {
         },
         {
           q: 'My shrimp\'s body has turned milky white - what is happening?',
-          a: 'A shrimp whose body (not just the shell) turns milky or opaque white is most likely suffering from a bacterial infection commonly called Milky Disease or White Muscle Disease, caused by Rickettsia-like or microsporidian organisms. The opacity is caused by infection spreading through muscle tissue. There is no reliable treatment for established infections - affected shrimp rarely recover. Isolate any milky-bodied shrimp immediately to prevent spread, as the pathogens can pass to tank mates through water and contact. After removing affected individuals, perform a 20% water change, increase water change frequency for several weeks, and do not introduce new shrimp until the tank has been clean for at least a month. Maintain excellent water quality - Milky Disease is more likely to take hold in stressed shrimp kept in suboptimal conditions.'
+          a: 'A shrimp whose body (not just the shell) turns milky or opaque white is most likely suffering from a bacterial infection commonly called Milky Disease or White Muscle Disease. It is often blamed on bacteria, but many cases are caused by microsporidian parasites (fungus-like single-celled organisms); a microscope is needed to tell them apart. The opacity is caused by infection spreading through muscle tissue. There is no reliable treatment for established infections - affected shrimp rarely recover. Isolate any milky-bodied shrimp immediately to prevent spread, as the pathogens can pass to tank mates through water and contact. After removing affected individuals, perform a 20% water change, increase water change frequency for several weeks, and do not introduce new shrimp until the tank has been clean for at least a month. Maintain excellent water quality - Milky Disease is more likely to take hold in stressed shrimp kept in suboptimal conditions.'
         }
       ]
     },
@@ -2458,7 +2653,7 @@ function renderTroubleshooting() {
         },
         {
           q: 'What are the best live plants for a shrimp tank?',
-          a: 'The best plants for shrimp are those that grow dense biofilm surfaces, provide physical refuge, and thrive without CO2 or high-tech lighting. Top tier: Java Moss and Christmas Moss - fine-textured structure that grows the richest biofilm and gives shrimplets their best refuge for the first few weeks of life. Subwassertang (a liverwort, not a true moss) has lobed fronds shrimp adore picking through. Guppy Grass (Najas guadalupensis) grows explosively, creates a dense tangle shrimplets hide in, and exports nutrients rapidly. Floating plants - Frogbit and Salvinia - soften harsh surface light, absorb nutrients from the water column, and provide dangling roots shrimp graze on constantly. Anubias species are indestructible, slow-growing plants whose leaves develop thick biofilm over time that shrimp graze on obsessively. Java Fern adds visual interest and biofilm surface - attach to wood or rock, never bury the rhizome. All of these grow well in low to medium light with no CO2.'
+          a: 'The best plants for shrimp are those that grow dense biofilm surfaces, provide physical refuge, and thrive without CO2 or high-tech lighting. Top tier: Java Moss and Christmas Moss - fine-textured structure that grows the richest biofilm and gives shrimplets their best refuge for the first few weeks of life. Subwassertang (a fern gametophyte, not a true moss) has lobed fronds shrimp adore picking through. Guppy Grass (Najas guadalupensis) grows explosively, creates a dense tangle shrimplets hide in, and exports nutrients rapidly. Floating plants - Frogbit and Salvinia - soften harsh surface light, absorb nutrients from the water column, and provide dangling roots shrimp graze on constantly. Anubias species are indestructible, slow-growing plants whose leaves develop thick biofilm over time that shrimp graze on obsessively. Java Fern adds visual interest and biofilm surface - attach to wood or rock, never bury the rhizome. All of these grow well in low to medium light with no CO2.'
         },
         {
           q: 'How do I deal with hair algae without using chemicals that could harm shrimp?',
@@ -2502,11 +2697,11 @@ function renderTroubleshooting() {
       faqs: [
         {
           q: 'Can Neocaridina live with Amano Shrimp or Ghost Shrimp?',
-          a: 'Amano Shrimp (Caridina multidentata) are excellent companions for Neocaridina - completely peaceful, from a different genus so no interbreeding is possible, and superb algae eaters. The only consideration is that Amanos are significantly larger and faster at food pellets, so make sure Neocaridina have access to food by placing wafers in multiple locations. Ghost Shrimp require an important caveat: true Ghost Shrimp (Palaemonetes paludosus) are peaceful and fine with Neocaridina. However, a species called Whisker Shrimp (Macrobrachium species) is frequently mislabeled and sold as Ghost Shrimp in many stores. Whisker Shrimp are significantly larger, have distinctly longer front claws, and are aggressive predators that will actively hunt and eat Neocaridina - including adults. If you have "Ghost Shrimp" that seem to be growing unusually large or that your Neocaridina avoid, suspect Whisker Shrimp and separate them immediately. True Ghost Shrimp stay small, transparent, and uninterested in other shrimp.'
+          a: 'Amano Shrimp (Caridina multidentata) are excellent companions for Neocaridina - completely peaceful, from a different genus so no interbreeding is possible, and superb algae eaters. The only consideration is that Amanos are significantly larger and faster at food pellets, so make sure Neocaridina have access to food by placing wafers in multiple locations. Ghost Shrimp require an important caveat: true Ghost Shrimp (Palaemon paludosus) are peaceful and fine with Neocaridina. However, a species called Whisker Shrimp (Macrobrachium species) is frequently mislabeled and sold as Ghost Shrimp in many stores. Whisker Shrimp are significantly larger, have distinctly longer front claws, and are aggressive predators that will actively hunt and eat Neocaridina - including adults. If you have "Ghost Shrimp" that seem to be growing unusually large or that your Neocaridina avoid, suspect Whisker Shrimp and separate them immediately. True Ghost Shrimp stay small, transparent, and uninterested in other shrimp.'
         },
         {
           q: 'Which fish are actually safe with shrimp?',
-          a: 'The safest fish for a shrimp tank are small, peaceful species whose mouths are physically too small to swallow an adult Neocaridina. Best options: Ember Tetra: tiny (2cm), peaceful, and largely uninterested in adult shrimp; one of the most reliably safe choices. Chili Rasbora (Boraras brigittae) - among the smallest freshwater fish available, completely non-predatory toward adults. Otocinclus: algae grazers that completely ignore shrimp of all sizes; arguably the single best fish companion for a shrimp tank. Pygmy Corydoras (Corydoras pygmaeus or hastatus) - small bottom dwellers that occupy different space and do not hunt shrimp. Celestial Pearl Danio: small enough to be safe with adults but will eat shrimplets. All nano fish will eat shrimplets to some extent - dense moss is essential to give juveniles refuge. Avoid: any fish over 4cm, bettas (individual variation makes them unpredictable), most gouramis, cichlids of any size, goldfish, loaches, and anything with a mouth large enough to accept a shrimp.'
+          a: 'The safest fish for a shrimp tank are small, peaceful species whose mouths are physically too small to swallow an adult Neocaridina. Best options: Ember Tetra: tiny (2cm), peaceful, and largely uninterested in adult shrimp; one of the most reliably safe choices. Chili Rasbora (Boraras brigittae) - among the smallest freshwater fish available, completely non-predatory toward adults. Otocinclus: algae grazers that completely ignore shrimp of all sizes; arguably the single best fish companion for a shrimp tank. Pygmy Corydoras (Gastrodermus pygmaeus or hastatus, formerly Corydoras) - small bottom dwellers that occupy different space and do not hunt shrimp. Celestial Pearl Danio: small enough to be safe with adults but will eat shrimplets. All nano fish will eat shrimplets to some extent - dense moss is essential to give juveniles refuge. Avoid: any fish over 4cm, bettas (individual variation makes them unpredictable), most gouramis, cichlids of any size, goldfish, loaches, and anything with a mouth large enough to accept a shrimp.'
         },
         {
           q: 'Can I mix different Neocaridina color forms in the same tank?',
@@ -2585,12 +2780,12 @@ function renderGlossary() {
     { term: 'Cycling', def: 'The process of establishing a colony of beneficial nitrogen-cycle bacteria (Nitrosomonas and Nitrobacter) in a new tank before adding shrimp. Takes 4–6 weeks fishless, or 1–2 weeks with a seeded filter.' },
     { term: 'dGH / dKH', def: 'Degrees of General Hardness and Carbonate Hardness - the unit used to measure GH and KH in the hobby. 1 dGH/dKH ≈ 17.9 ppm.' },
     { term: 'Drip acclimation', def: 'A slow method of introducing shrimp to new water by dripping new water into the transport bag or a small container over 30–60 minutes. Reduces parameter shock.' },
-    { term: 'GH (General Hardness)', def: 'A measure of dissolved calcium and magnesium in water. Critical for shell formation and successful molting. Neocaridina prefer 7–15 dGH. Too low GH = failed molts and WROD.' },
+    { term: 'GH (General Hardness)', def: 'A measure of dissolved calcium and magnesium in water. Critical for shell formation and successful molting. Neocaridina do best at 6–8 dGH (safe range 4–12). Too low GH = failed molts and WROD.' },
     { term: 'Grade', def: 'A quality descriptor for color density and coverage in selectively bred shrimp. Higher grades have more opaque, consistent color. Examples: Sakura (entry) → Fire Red → Painted Fire Red for cherry shrimp.' },
     { term: 'IAL (Indian Almond Leaf)', def: 'Dried leaves of Terminalia catappa, commonly used in shrimp tanks. Release tannins that lower pH slightly, have mild antibacterial properties, and provide an excellent biofilm grazing surface.' },
     { term: 'Inert substrate', def: 'A substrate that does not affect water chemistry - plain gravel, sand, or lava rock. Preferred for Neocaridina tanks where stable, neutral-to-alkaline parameters are needed.' },
     { term: 'Inter-molt', def: 'The period between molts when a shrimp\'s shell is fully hardened and it is actively feeding, growing, and behaving normally.' },
-    { term: 'KH (Carbonate Hardness)', def: 'A measure of dissolved carbonates and bicarbonates in water. Acts as a pH buffer - higher KH means more stable pH. Neocaridina prefer 2–8 dKH.' },
+    { term: 'KH (Carbonate Hardness)', def: 'A measure of dissolved carbonates and bicarbonates in water. Acts as a pH buffer - higher KH means more stable pH. Neocaridina do best at 2–5 dKH (safe range 1–8).' },
     { term: 'Mating swarm', def: 'The frantic swimming behavior of male shrimp immediately after a female molts and releases pheromones. Males swim rapidly in all directions searching for the female. Normal and expected behavior.' },
     { term: 'Meiofauna', def: 'Microscopic organisms (copepods, nematodes, rotifers, ostracods) that live in the substrate and water column. Contribute to biofilm complexity and provide supplemental food for shrimplets.' },
     { term: 'Neocaridina', def: 'A genus of dwarf freshwater shrimp originating from eastern Asia. All common color forms (cherry, blue dream, snowball, etc.) are the same species, Neocaridina davidi. Hardy, beginner-friendly, and widely kept.' },
@@ -2598,15 +2793,15 @@ function renderGlossary() {
     { term: 'Nitrite (NO2)', def: 'An intermediate product of the nitrogen cycle, produced by Nitrosomonas bacteria breaking down ammonia. Highly toxic - should read 0 ppm in an established tank.' },
     { term: 'Nitrogen cycle', def: 'The biological process by which ammonia (from waste) is converted to nitrite by Nitrosomonas bacteria, then to nitrate by Nitrobacter bacteria. A cycled tank maintains 0 ammonia and 0 nitrite continuously.' },
     { term: 'Parameters', def: 'Shorthand for water chemistry values - pH, GH, KH, TDS, ammonia, nitrite, nitrate, and temperature. Testing parameters is the first step in diagnosing any shrimp problem.' },
-    { term: 'pH', def: 'A measure of water acidity or alkalinity on a scale of 0–14. 7.0 is neutral. Neocaridina prefer 6.8–7.8. pH is influenced by KH, CO2, and certain substrates.' },
-    { term: 'Planaria', def: 'Flat, triangular-headed white worms that can appear in shrimp tanks. Harmless to adult shrimp but can attack eggs and newly molted individuals. Treated with Planaria Zero.' },
+    { term: 'pH', def: 'A measure of water acidity or alkalinity on a scale of 0–14. 7.0 is neutral. Neocaridina do best at about 7.0–7.6 (safe range 6.5–8.0). pH is influenced by KH, CO2, and certain substrates.' },
+    { term: 'Planaria', def: 'Flat, triangular-headed white worms that can appear in shrimp tanks. Harmless to adult shrimp but can attack eggs and newly molted individuals. Treated with a betel nut extract product such as No-Planaria; see Molt &amp; Health.' },
     { term: 'Pre-molt', def: 'The period before a molt when a shrimp stops eating, may appear pale or dull, and begins reabsorbing calcium from its old shell. Can last days to a week.' },
     { term: 'Remineralizer', def: 'A product added to RO or distilled water to restore GH and KH. Salty Shrimp GH+ is the most widely used for Neocaridina. Allows precise control of water hardness.' },
     { term: 'RO water', def: 'Reverse Osmosis water - water purified by forcing it through a semipermeable membrane, removing nearly all dissolved minerals. Used by experienced keepers who want precise control of water chemistry by remineralizing from zero.' },
     { term: 'Saddle', def: 'A yellowish patch visible behind the head of a mature female shrimp, under the dorsal shell. Unfertilized eggs waiting in the ovaries. When the female molts and is fertilized, the saddle becomes a clutch of eggs carried under the tail.' },
     { term: 'Shrimplet', def: 'A newly hatched or juvenile shrimp. Neocaridina shrimplets are born as fully formed miniature shrimp (1–2mm) with no larval stage in freshwater.' },
     { term: 'Sponge filter', def: 'A simple filter that draws water through a sponge using an air pump and uplift tube. Provides biological filtration with gentle flow and zero risk of sucking up shrimplets - the standard for shrimp tanks.' },
-    { term: 'TDS (Total Dissolved Solids)', def: 'A measure of all dissolved substances in water, in parts per million (ppm). Neocaridina prefer 150–250 ppm. TDS rises with mineral content and falls with RO or rain water addition. Measured with an inexpensive pen meter.' },
+    { term: 'TDS (Total Dissolved Solids)', def: 'A measure of all dissolved substances in water, in parts per million (ppm). Neocaridina do best at 200–250 ppm (safe range 150–300). TDS rises with mineral content and falls with RO or rain water addition. Measured with an inexpensive pen meter.' },
     { term: 'Tannins', def: 'Natural polyphenol compounds released by botanicals, driftwood, and leaves. They stain water a tea color, lower pH slightly, and have mild antibacterial properties. Beneficial in shrimp tanks; loved by shrimp.' },
     { term: 'Vorticella', def: 'A stalked ciliate protozoan that attaches to shrimp shells, appearing as white fuzzy tufts. Opportunistic in high-waste tanks. Treated with salt or hydrogen peroxide dips; not directly fatal but stressful.' },
     { term: 'WROD (White Ring of Death)', def: 'A failed molt where the new shell hardens in the wrong position, trapping the shrimp at the junction of head and body. Visible as a white ring around the shrimp\'s midsection. Almost always fatal. Primary cause: low GH.' }
@@ -2677,7 +2872,7 @@ function renderParameters() {
       note:'Reflects overall mineral density. Below 150 ppm risks osmotic shock and WROD. Above 350 ppm suggests waste buildup or overly hard tap water.' }) +
     paramBar({ label:'Temperature', unit:'°F', scaleMin:60, scaleMax:85,
       accMin:65, accMax:78, ideMin:68, ideMax:74,
-      note:'Cooler water extends lifespan and reduces metabolic stress; warmer water speeds breeding and the life cycle. Above 80°F causes dangerous oxygen depletion.' }) +
+      note:'Cooler water extends lifespan and reduces metabolic stress; warmer water speeds breeding and the life cycle. Above 78°F, warm water holds less oxygen and heat stress begins.' }) +
     paramBar({ label:'Nitrate (NO₃)', unit:'ppm', scaleMin:0, scaleMax:40,
       accMin:0, accMax:20, ideMin:0, ideMax:10,
       note:'Shrimp are far more sensitive to nitrate than most tropical fish. Above 20 ppm weakens immune systems and causes failed molts over time. Manage with water changes and fast-growing plants.' }) +
@@ -2836,7 +3031,7 @@ function renderEvaluator() {
 
     '<div class="eval-step reveal">' +
       '<div class="eval-step-title"><span class="eval-step-num">4</span>Remineralizer Dosing</div>' +
-      '<p style="font-size:0.79rem;color:var(--mid-text);margin-bottom:1rem">Volume auto-fills from Tank Setup. Calculates Salty Shrimp GH+ dose for RO or distilled water changes.</p>' +
+      '<p style="font-size:0.79rem;color:var(--mid-text);margin-bottom:1rem">Volume auto-fills from Tank Setup. Estimates a remineralizer dose for RO or distilled water changes. The full Dosing Calculator (Tools) covers more products.</p>' +
       '<div class="tool-row"><label class="tool-label">Change volume</label>' +
         '<div class="tool-input-group"><input class="tool-input" id="ev-rem-vol" type="number" value="2" min="0.1" step="0.5" oninput="evRemCalc()"><span class="tool-unit">US gal</span></div></div>' +
       '<div class="tool-row"><label class="tool-label">Starting GH (RO = 0)</label>' +
@@ -2844,9 +3039,9 @@ function renderEvaluator() {
       '<div class="tool-row"><label class="tool-label">Target GH</label>' +
         '<div class="tool-input-group"><input class="tool-input" id="ev-rem-target" type="number" value="7" min="1" step="0.5" oninput="evRemCalc()"><span class="tool-unit">dGH</span></div></div>' +
       '<div class="tool-row"><label class="tool-label">Dose rate</label>' +
-        '<div class="tool-input-group"><input class="tool-input" id="ev-rem-rate" type="number" value="1" min="0.1" step="0.1" oninput="evRemCalc()"><span class="tool-unit">dGH per 1/4 tsp / 10L</span></div></div>' +
+        '<div class="tool-input-group"><input class="tool-input" id="ev-rem-rate" type="number" value="0.33" min="0.05" step="0.01" oninput="evRemCalc()"><span class="tool-unit">g per 10 L per +1 dGH</span></div></div>' +
       '<div class="tool-result" id="ev-rem-result" style="font-size:1rem;padding:0.5rem 0.85rem;margin:0.5rem 0">--</div>' +
-      '<div class="tool-note">Salty Shrimp GH+ raises ~1 dGH per 1/4 tsp per 10 L. Always dissolve before adding. Adjust rate for other products.</div>' +
+      '<div class="tool-note">Default rate is from the Salty Shrimp GH/KH+ label: about 2 g (one level scoop) per 10 L raises GH by about 6 (and KH by about 3), so 0.33 g per 10 L per dGH. Check your product\'s label, dissolve fully before adding, and test GH after mixing.</div>' +
     '</div>' +
 
     '<div class="eval-step reveal">' +
@@ -3026,15 +3221,13 @@ function evRemCalc() {
   var vol    = parseFloat(document.getElementById('ev-rem-vol').value) || 0;
   var start  = parseFloat(document.getElementById('ev-rem-start').value) || 0;
   var target = parseFloat(document.getElementById('ev-rem-target').value) || 0;
-  var rate   = parseFloat(document.getElementById('ev-rem-rate').value) || 1;
+  var rate   = parseFloat(document.getElementById('ev-rem-rate').value) || 0.33;
   var volL   = vol * 3.785;
   var delta  = Math.max(0, target - start);
-  var qtsp   = (delta / rate) * (volL / 10);
-  var grams  = qtsp * 1.4;
-  var tsp    = qtsp / 4;
+  var grams  = delta * rate * (volL / 10);
   var el     = document.getElementById('ev-rem-result');
   if (el) el.textContent = delta <= 0 ? 'Target GH already met' :
-    grams.toFixed(1) + ' g  |  ' + tsp.toFixed(2) + ' tsp  |  ' + qtsp.toFixed(1) + ' x 1/4 tsp';
+    grams.toFixed(1) + ' g for ' + volL.toFixed(1) + ' L  |  about ' + (grams / 2).toFixed(1) + ' level scoops (2 g each)';
 }
 
 function evTdsCalc() {
@@ -3999,6 +4192,12 @@ function renderPage(p, i) {
   else if (p.type === 'parameters') body = renderParameters();
   else if (p.type === 'tools') body = renderTools();
   else if (p.type === 'evaluator') body = renderEvaluator();
+  else if (p.type === 'meds') body = renderSs18Meds();
+  else if (p.type === 'testlog') body = renderSs18TestLog();
+  else if (p.type === 'dosing') body = renderSs18Dose();
+  else if (p.type === 'quiz') body = renderSs18Quiz();
+  else if (p.type === 'help') body = renderSs18Help();
+  else if (p.type === 'sources') body = renderSs18Sources();
   else body = renderStub(p);
   return '<div class="page' + (i === 0 ? ' active' : '') + '" id="page-' + p.id + '">' +
     buildPageHeader(p, i) + body + buildPageNav(i) + '</div>';
@@ -4033,7 +4232,7 @@ function toggleFaq(btn) {
 var SS_TAXA = {
   // Species page
   'neocaridina: color forms': { latin: 'Neocaridina davidi', title: 'Neocaridina davidi' },
-  'ghost shrimp': { latin: 'Palaemonetes paludosus' },
+  'ghost shrimp': { latin: 'Palaemon paludosus' },
   'bamboo / vampire shrimp': { latin: 'Atyopsis moluccensis', title: 'Bamboo Shrimp' },
   'red cherry': { latin: 'Neocaridina davidi', form: true, own: true },
   'blue dream': { latin: 'Neocaridina davidi', form: true, own: true },
@@ -4088,7 +4287,7 @@ var SS_TAXA = {
   'chili rasbora': { latin: 'Boraras brigittae' },
   'celestial pearl danio': { latin: 'Danio margaritatus' },
   'otocinclus': { latin: 'Otocinclus affinis' },
-  'pygmy corydoras': { latin: 'Corydoras pygmaeus' },
+  'pygmy corydoras': { latin: 'Corydoras pygmaeus', title: 'Pygmy Corydoras' },
   'endlers livebearer': { latin: 'Poecilia wingei' },
   'sparkling gourami': { latin: 'Trichopsis pumila' },
   'honey gourami': { latin: 'Trichogaster chuna' },
@@ -4096,7 +4295,7 @@ var SS_TAXA = {
   'neon / cardinal tetra': { latin: 'Paracheirodon innesi', title: 'Neon Tetra' },
   'goldfish / koi': { latin: 'Carassius auratus', title: 'Goldfish' },
   'angelfish': { latin: 'Pterophyllum scalare' },
-  'assassin snail as population control': { latin: 'Clea helena', title: 'Assassin Snail' },
+  'assassin snail as population control': { latin: 'Anentome helena', title: 'Assassin Snail' },
   // Glossary
   'caridina': { latin: 'Caridina' },
   'neocaridina': { latin: 'Neocaridina' },
@@ -4597,6 +4796,7 @@ function ssRenderSheetExtras(card, rec) {
   document.getElementById('ssShareBtn').addEventListener('click', function () { ssShareCard(card, this); });
   document.getElementById('ssCmpBtn').addEventListener('click', function () { ssCmpToggle(card.slug); ssCmpSyncSheetBtn(); });
   if (typeof xlSheetLink === 'function') xlSheetLink(card, links);
+  if (typeof ss18FhLink === 'function') ss18FhLink(card, links);
 }
 function ssShareCard(card, btn) {
   var url = location.href.split('#')[0] + '#' + card.slug;
@@ -5593,6 +5793,7 @@ function ssShelfRender() {
       '<div class="ss-broods">' + active.map(ssBroodLine).join('') + '</div>' +
       '<div class="ss-log-row" id="ssLog-' + t.id + '">' +
         '<button type="button" class="ss-quiz-next" data-shelf="log" data-t="' + t.id + '">&#129370; Log berried female</button>' +
+        '<button type="button" class="ss-link-btn" data-shelf="tests" data-t="' + t.id + '">&#128200; Water tests' + (t.tests && t.tests.length ? ' (' + t.tests.length + ')' : '') + '</button>' +
         (/^(Red|Blue|Yellow|Snow|Bloody|Choc|Orange)/.test(t.keeps) ? '<button type="button" class="ss-link-btn" data-shelf="care" data-t="' + t.id + '">&#128196; Buyer care sheet</button>' : '') +
       '</div>' +
       (past.length ? '<details class="ss-brood-hist"><summary>Brood history: ' + past.length + ' logged, ' + hatched.length + ' hatched' + (avg ? ', average ' + avg + ' days' : '') + '</summary>' +
@@ -5621,6 +5822,7 @@ function ssShelfClick(e) {
     return { b: hit, t: tank };
   }
   if (act === 'new') { ssShelfEdit = 'new'; ssShelfRender(); }
+  else if (act === 'tests' && t) { ssShelfClose(); if (typeof ss18Log !== 'undefined' && ss18Log) ss18Log.active = t.id; navigateTo('testlog'); if (typeof ss18Log !== 'undefined' && ss18Log) ss18Log.render(); return; }
   else if (act === 'edit') { ssShelfEdit = t.id; ssShelfRender(); }
   else if (act === 'cancel') { ssShelfEdit = null; ssShelfRender(); }
   else if (act === 'tank-save') {
@@ -6317,9 +6519,808 @@ function init() {
   if (typeof ssShelfInit === 'function') ssShelfInit();
   if (typeof ssTsInit === 'function') ssTsInit();
   if (typeof ssThemeInit === 'function') ssThemeInit();
+  if (typeof ss18Init === 'function') ss18Init();
 }
 
 document.addEventListener('DOMContentLoaded', init);
+</script>
+<script>
+'use strict';
+// ═════════════════════════════════════════════════════════════════
+// BT KIT (beneathtrees shared tools, Dec 2026): quiz with levels,
+// water test log with trends, Photo check with photo picks, helpers.
+// Ported from The Freshwater Handbook for the generation 1 guides.
+// ES5 and string concatenation only (house rule for these files).
+// Each app passes its own storage key and content; nothing here
+// touches the app's own code.
+// ═════════════════════════════════════════════════════════════════
+var BT = (function () {
+  'use strict';
+  function esc(x) { return String(x == null ? '' : x).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
+  function load(key, def) { try { var v = JSON.parse(localStorage.getItem(key)); return v == null ? def : v; } catch (e) { return def; } }
+  function save(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); return true; } catch (e) { return false; } }
+  function today() { var d = new Date(); return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2); }
+  function download(name, text, type) {
+    try {
+      var b = new Blob([text], { type: type || 'text/plain' });
+      var a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = name;
+      document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1500);
+    } catch (e) { /* downloads blocked */ }
+  }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function csvCell(v) { v = String(v == null ? '' : v); return /[",\n]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }
+  function el(id) { return document.getElementById(id); }
+  // App class names the kit borrows for buttons, tables and form rows (The Shrimp Shelf's by default).
+  var CLS = { btn: 'ss-link-btn', table: 'data-table', prose: 'prose', row: 'tool-row', label: 'tool-label', select: 'tool-select' };
+  function setClasses(o) { for (var k in o) CLS[k] = o[k]; }
+
+  // ── Medals and badges (drawn, no images) ──
+  var MEDAL = { gold: ['#d9a82b', '#8a6410', 'Gold'], silver: ['#b9c2cc', '#6b7680', 'Silver'], bronze: ['#c98a4f', '#7a4b20', 'Bronze'] };
+  function medalSVG(kind, size) {
+    var m = MEDAL[kind]; size = size || 34;
+    if (!m) return '<svg class="bt-medal" width="' + size + '" height="' + size + '" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="15" fill="none" stroke="currentColor" stroke-opacity=".35" stroke-width="2" stroke-dasharray="4 4"/></svg>';
+    return '<svg class="bt-medal" width="' + size + '" height="' + size + '" viewBox="0 0 40 40" role="img" aria-label="' + m[2] + ' medal">' +
+      '<path d="M12 2h6l3 9h-6zM28 2h-6l-3 9h6z" fill="' + m[1] + '"/>' +
+      '<circle cx="20" cy="24" r="13" fill="' + m[0] + '" stroke="' + m[1] + '" stroke-width="2"/>' +
+      '<path d="M20 16l2.4 5 5.4.6-4 3.7 1.1 5.3L20 28l-4.9 2.6 1.1-5.3-4-3.7 5.4-.6z" fill="#fff" fill-opacity=".85"/></svg>';
+  }
+
+  // ═══ QUIZ WITH LEVELS ═══
+  // cfg: { key, app, mount (element id), levels: [{ name, diff, title, qs: [{ q, a, w: [3], why, link }] }],
+  //        link: function (link) -> { href, label, onclick? }, bonusTitle, pass (8), size (10) }
+  function Quiz(cfg) {
+    this.cfg = cfg; cfg.pass = cfg.pass || 8; cfg.size = cfg.size || 10;
+    this.st = load(cfg.key, null) || { levels: {}, run: null, title: '', name: '' };
+    if (!this.st.levels) this.st.levels = {};
+    this.armReset = false;
+  }
+  Quiz.prototype.save = function () { save(this.cfg.key, this.st); };
+  Quiz.prototype.lv = function (i) { return this.st.levels[i] || { best: 0, medal: '', attempts: 0, passed: false }; };
+  Quiz.prototype.unlocked = function (i) { return i === 0 || this.lv(i - 1).passed; };
+  Quiz.prototype.allPassed = function () { for (var i = 0; i < this.cfg.levels.length; i++) if (!this.lv(i).passed) return false; return true; };
+  Quiz.prototype.allGold = function () { for (var i = 0; i < this.cfg.levels.length; i++) if (this.lv(i).medal !== 'gold') return false; return true; };
+  Quiz.prototype.titles = function () {
+    var t = [], self = this;
+    this.cfg.levels.forEach(function (L, i) { if (self.lv(i).passed) t.push(L.title); });
+    if (this.cfg.bonusTitle && this.allGold()) t.push(this.cfg.bonusTitle);
+    return t;
+  };
+  Quiz.prototype.root = function () { return el(this.cfg.mount); };
+  Quiz.prototype.render = function () {
+    var r = this.root(); if (!r) return;
+    if (this.st.run) { this.renderQ(); return; }
+    var self = this, c = this.cfg, html = '';
+    var done = c.levels.filter(function (L, i) { return self.lv(i).passed; }).length;
+    var titles = this.titles();
+    html += '<div class="bt-qz-head"><div><div class="bt-qz-kicker">Your progress</div><div class="bt-qz-prog">' + done + ' of ' + c.levels.length + ' levels passed</div>' +
+      (titles.length ? '<label class="bt-qz-titlepick">Title shown: <select data-bt="title">' + titles.map(function (t) { return '<option' + (t === (self.st.title || titles[titles.length - 1]) ? ' selected' : '') + '>' + esc(t) + '</option>'; }).join('') + '</select></label>' : '<div class="bt-qz-note">Pass Level 1 to earn your first title.</div>') +
+      '</div><div class="bt-qz-medals">' + c.levels.map(function (L, i) { return medalSVG(self.lv(i).medal, 30); }).join('') + '</div></div>';
+    html += '<div class="bt-qz-levels">';
+    c.levels.forEach(function (L, i) {
+      var s = self.lv(i), open = self.unlocked(i);
+      html += '<div class="bt-qz-level' + (open ? '' : ' locked') + (s.passed ? ' passed' : '') + '">' +
+        '<div class="bt-qz-lnum">' + (open ? (i + 1) : '🔒') + '</div>' +
+        '<div class="bt-qz-lbody"><div class="bt-qz-lname">Level ' + (i + 1) + ': ' + esc(L.name) + ' <span class="bt-qz-diff">' + esc(L.diff) + '</span></div>' +
+        '<div class="bt-qz-lmeta">' + (s.attempts ? 'Best ' + s.best + ' of ' + c.size + (s.medal ? ', ' + MEDAL[s.medal][2] + ' medal' : '') + ' · ' + s.attempts + ' tr' + (s.attempts === 1 ? 'y' : 'ies') : (open ? L.qs.length + ' questions, ' + c.size + ' per round. Pass with ' + c.pass + '.' : 'Pass Level ' + i + ' to unlock')) +
+        (s.passed ? ' · Title: ' + esc(L.title) : '') + '</div></div>' +
+        medalSVG(s.medal, 30) +
+        (open ? '<button type="button" class="' + CLS.btn + ' bt-btn" data-bt="start" data-i="' + i + '">' + (s.attempts ? 'Play again' : 'Start') + '</button>' : '') +
+        '</div>';
+    });
+    html += '</div>';
+    if (this.allPassed()) {
+      html += '<div class="bt-qz-cert-box"><div class="bt-qz-lname">🎓 All levels passed</div><p>Print your certificate.</p>' +
+        '<label class="bt-qz-name">Name on the certificate <input type="text" data-bt="name" maxlength="60" value="' + esc(this.st.name || '') + '"></label>' +
+        '<button type="button" class="' + CLS.btn + ' bt-btn" data-bt="cert">🖨 Print certificate</button></div>';
+    }
+    html += '<div class="bt-qz-foot"><button type="button" class="bt-btn-plain" data-bt="reset">' + (this.armReset ? 'Tap again to erase all quiz progress' : 'Reset quiz progress') + '</button></div>' +
+      '';
+    r.innerHTML = html;
+    this.bind();
+  };
+  Quiz.prototype.bind = function () {
+    var self = this, r = this.root();
+    r.onclick = function (e) {
+      var b = e.target.closest ? e.target.closest('[data-bt]') : null; if (!b || b.tagName === 'SELECT' || b.tagName === 'INPUT') return;
+      var a = b.getAttribute('data-bt');
+      if (a === 'start') self.start(+b.getAttribute('data-i'));
+      else if (a === 'answer') self.answer(+b.getAttribute('data-k'));
+      else if (a === 'next') self.next();
+      else if (a === 'quit') { self.st.run = null; self.save(); self.render(); }
+      else if (a === 'levels') { self.st.run = null; self.save(); self.render(); }
+      else if (a === 'cert') self.cert();
+      else if (a === 'reset') {
+        if (!self.armReset) { self.armReset = true; self.render(); return; }
+        var nm = self.st.name; self.st = { levels: {}, run: null, title: '', name: nm }; self.armReset = false; self.save(); self.render();
+      }
+    };
+    r.onchange = function (e) {
+      var t = e.target; if (!t || !t.getAttribute) return;
+      if (t.getAttribute('data-bt') === 'title') { self.st.title = t.value; self.save(); }
+      if (t.getAttribute('data-bt') === 'name') { self.st.name = t.value; self.save(); }
+    };
+  };
+  Quiz.prototype.start = function (i) {
+    var L = this.cfg.levels[i]; if (!L || !this.unlocked(i)) return;
+    var order = shuffle(L.qs.map(function (q, k) { return k; })).slice(0, this.cfg.size);
+    this.st.run = { level: i, order: order, opts: order.map(function (k) { return shuffle([0, 1, 2, 3]); }), i: 0, score: 0, missed: [], answered: -1 };
+    this.save(); this.renderQ();
+  };
+  Quiz.prototype.cur = function () { var R = this.st.run; return this.cfg.levels[R.level].qs[R.order[R.i]]; };
+  Quiz.prototype.optText = function (q, k) { return k === 0 ? q.a : q.w[k - 1]; };
+  Quiz.prototype.renderQ = function () {
+    var R = this.st.run, r = this.root(); if (!R || !r) return;
+    if (R.i >= R.order.length) { this.finish(); return; }
+    var L = this.cfg.levels[R.level], q = this.cur(), self = this, ans = R.answered;
+    var html = '<div class="bt-qz-top"><span>Level ' + (R.level + 1) + ': ' + esc(L.name) + '</span><span>Question ' + (R.i + 1) + ' of ' + R.order.length + ' · Score ' + R.score + '</span></div>' +
+      '<div class="bt-qz-q" id="' + this.cfg.mount + '-q" tabindex="-1">' + esc(q.q) + '</div><div class="bt-qz-opts">';
+    R.opts[R.i].forEach(function (k) {
+      var cls = 'bt-qz-opt';
+      if (ans >= 0) { if (k === 0) cls += ' right'; else if (k === ans) cls += ' wrong'; }
+      html += '<button type="button" class="' + cls + '" data-bt="answer" data-k="' + k + '"' + (ans >= 0 ? ' disabled' : '') + '>' + esc(self.optText(q, k)) + (ans >= 0 && k === 0 ? ' ✓' : (ans >= 0 && k === ans ? ' ✗' : '')) + '</button>';
+    });
+    html += '</div>';
+    if (ans >= 0) {
+      var lk = q.link && this.cfg.link ? this.cfg.link(q.link) : null;
+      html += '<div class="bt-qz-why ' + (ans === 0 ? 'ok' : 'no') + '" role="status"><strong>' + (ans === 0 ? 'Right.' : 'Not quite.') + '</strong> ' + esc(q.why) +
+        (lk ? ' <a href="' + esc(lk.href) + '"' + (lk.onclick ? ' onclick="' + esc(lk.onclick) + '"' : '') + '>Read more: ' + esc(lk.label) + '</a>' : '') + '</div>' +
+        '<div class="bt-qz-actions"><button type="button" class="' + CLS.btn + ' bt-btn" data-bt="next" id="' + this.cfg.mount + '-next">' + (R.i + 1 < R.order.length ? 'Next question' : 'See my result') + '</button></div>';
+    } else {
+      html += '<div class="bt-qz-actions"><button type="button" class="bt-btn-plain" data-bt="quit">Leave this round</button></div>';
+    }
+    r.innerHTML = html; this.bind();
+    var f = el(this.cfg.mount + (ans >= 0 ? '-next' : '-q')); if (f && f.focus) try { f.focus({ preventScroll: ans < 0 }); } catch (e) { f.focus(); }
+  };
+  Quiz.prototype.answer = function (k) {
+    var R = this.st.run; if (!R || R.answered >= 0) return;
+    R.answered = k;
+    if (k === 0) R.score++; else R.missed.push(R.order[R.i]);
+    this.save(); this.renderQ();
+  };
+  Quiz.prototype.next = function () { var R = this.st.run; if (!R) return; R.i++; R.answered = -1; this.save(); this.renderQ(); };
+  Quiz.prototype.finish = function () {
+    var R = this.st.run, c = this.cfg, L = c.levels[R.level], s = this.lv(R.level);
+    var medal = R.score >= c.size ? 'gold' : R.score >= c.size - 1 ? 'silver' : R.score >= c.pass ? 'bronze' : '';
+    var rank = { '': 0, bronze: 1, silver: 2, gold: 3 };
+    var wasPassed = s.passed;
+    s.attempts = (s.attempts || 0) + 1; s.best = Math.max(s.best || 0, R.score);
+    if (rank[medal] > rank[s.medal || '']) s.medal = medal;
+    if (R.score >= c.pass) s.passed = true;
+    this.st.levels[R.level] = s;
+    if (s.passed && !wasPassed) this.st.title = L.title;
+    var missed = R.missed.map(function (k) { return L.qs[k]; });
+    this.st.run = null; this.save();
+    var next = R.level + 1 < c.levels.length && s.passed;
+    var html = '<div class="bt-qz-result"><div class="bt-qz-big">' + medalSVG(medal, 64) + '</div>' +
+      '<div class="bt-qz-score">' + R.score + ' of ' + R.order.length + '</div>' +
+      '<p>' + (R.score >= c.pass ? (medal === 'gold' ? 'Perfect round! ' : '') + 'Level passed' + (medal ? ' with a ' + MEDAL[medal][2].toLowerCase() + ' medal' : '') + '. Title earned: <strong>' + esc(L.title) + '</strong>.' + (next && !wasPassed ? ' Level ' + (R.level + 2) + ' is now open.' : '') : 'You need ' + c.pass + ' to pass. Read the explanations below and try again.') + '</p>' +
+      (this.allGold() && c.bonusTitle ? '<p>Gold on every level: you are a <strong>' + esc(c.bonusTitle) + '</strong>!</p>' : '') +
+      (missed.length ? '<div class="bt-qz-missed"><div class="bt-qz-lname">Review what you missed</div>' + missed.map(function (q) { return '<div class="bt-qz-miss"><div class="bt-qz-mq">' + esc(q.q) + '</div><div>Answer: <strong>' + esc(q.a) + '</strong>. ' + esc(q.why) + '</div></div>'; }).join('') + '</div>' : '') +
+      '<div class="bt-qz-actions"><button type="button" class="' + CLS.btn + ' bt-btn" data-bt="start" data-i="' + R.level + '">Play this level again</button>' +
+      (next ? '<button type="button" class="' + CLS.btn + ' bt-btn" data-bt="start" data-i="' + (R.level + 1) + '">Go to Level ' + (R.level + 2) + '</button>' : '') +
+      '<button type="button" class="bt-btn-plain" data-bt="levels">All levels</button></div></div>';
+    this.root().innerHTML = html; this.bind();
+  };
+  Quiz.prototype.cert = function () {
+    var c = this.cfg, self = this, box = el('bt-print-cert');
+    if (!box) { box = document.createElement('div'); box.id = 'bt-print-cert'; box.className = 'bt-qz-cert'; document.body.appendChild(box); }
+    var d = new Date();
+    box.innerHTML = '<div class="bt-cert"><div class="bt-cert-app">' + esc(c.app) + '</div><div class="bt-cert-h">Certificate of Achievement</div>' +
+      '<div class="bt-cert-p">This certifies that</div><div class="bt-cert-name">' + esc(this.st.name || 'A dedicated keeper') + '</div>' +
+      '<div class="bt-cert-p">passed every level of the ' + esc(c.app) + ' quiz and holds the title</div>' +
+      '<div class="bt-cert-title">' + esc(this.st.title || this.titles().slice(-1)[0] || '') + '</div>' +
+      '<div class="bt-cert-medals">' + c.levels.map(function (L, i) { return '<div>' + medalSVG(self.lv(i).medal, 44) + '<div class="bt-cert-l">' + esc(L.name) + '</div></div>'; }).join('') + '</div>' +
+      '<div class="bt-cert-p">' + d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) + ' · beneathtrees.org</div></div>';
+    document.body.classList.add('bt-printing-cert');
+    var off = function () { document.body.classList.remove('bt-printing-cert'); window.removeEventListener('afterprint', off); };
+    window.addEventListener('afterprint', off);
+    setTimeout(function () { try { window.print(); } catch (e) { /* print blocked */ } setTimeout(off, 1500); }, 60);
+  };
+
+  // ═══ WATER TEST LOG ═══
+  // cfg: { mount, tanks: function () -> [{ id, name, tests: [] }], save: function (), params: [{ k, label, unit, ok:[lo,hi], ideal:[lo,hi], step }],
+  //        analyze: function (tank, tests) -> [{ level: 'warn'|'info', text }], app, emptyHtml }
+  function TestLog(cfg) { this.cfg = cfg; this.active = null; }
+  TestLog.prototype.tank = function () {
+    var ts = this.cfg.tanks(), self = this, t = null;
+    ts.some(function (x) { if (x.id === self.active) { t = x; return true; } return false; });
+    if (!t) { t = ts[0] || null; this.active = t ? t.id : null; }
+    if (t && !t.tests) t.tests = [];
+    return t;
+  };
+  TestLog.prototype.render = function () {
+    var r = el(this.cfg.mount); if (!r) return;
+    var c = this.cfg, ts = c.tanks(), t = this.tank(), self = this;
+    if (!t) { r.innerHTML = c.emptyHtml; this.bind(); return; }
+    var tests = t.tests.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; });
+    var html = '<div class="' + CLS.row + ' bt-tl-pick"><label class="' + CLS.label + '" for="' + c.mount + '-tank">Tank</label><select class="' + CLS.select + '" id="' + c.mount + '-tank" data-bt="tank">' +
+      ts.map(function (x) { return '<option value="' + esc(x.id) + '"' + (x.id === t.id ? ' selected' : '') + '>' + esc(x.name || 'Tank') + '</option>'; }).join('') + '</select></div>';
+    html += '<form class="bt-tl-form" data-bt="form"><div class="bt-tl-grid"><label>Date <input type="date" name="date" value="' + today() + '" required></label>' +
+      c.params.map(function (p) { return '<label>' + esc(p.label) + (p.unit ? ' <span class="bt-unit">' + esc(p.unit) + '</span>' : '') + ' <input type="number" name="' + p.k + '" step="' + (p.step || 'any') + '" min="0" inputmode="decimal"></label>'; }).join('') +
+      '<label class="bt-tl-wide">Note <input type="text" name="note" maxlength="140" placeholder="Water change, new shrimp, dosed minerals..."></label></div>' +
+      '<button type="submit" class="' + CLS.btn + ' bt-btn">Save test</button> <span class="bt-tl-msg" role="status"></span></form>';
+    var warns = c.analyze(t, tests);
+    if (tests.length) {
+      html += '<div class="bt-tl-warn">' + (warns.length ? warns.map(function (w) { return '<div class="bt-tl-w ' + (w.level || 'warn') + '">' + (w.level === 'info' ? 'ℹ️ ' : '⚠️ ') + esc(w.text) + '</div>'; }).join('') : '<div class="bt-tl-w ok">✓ No warnings from your recent tests.</div>') + '</div>';
+      html += '<div class="bt-tl-charts">' + c.params.map(function (p) { return self.chart(p, tests); }).join('') + '</div>';
+      html += '<div class="bt-tl-tablewrap"><table class="' + CLS.table + ' bt-tl-table"><thead><tr><th>Date</th>' + c.params.map(function (p) { return '<th>' + esc(p.label) + '</th>'; }).join('') + '<th>Note</th><th><span class="bt-sr">Delete</span></th></tr></thead><tbody>' +
+        tests.slice().reverse().map(function (x) {
+          return '<tr><td>' + esc(x.date) + '</td>' + c.params.map(function (p) { var v = x[p.k]; var bad = v != null && v !== '' && p.ok && (v < p.ok[0] || v > p.ok[1]); return '<td' + (bad ? ' class="bt-bad"' : '') + '>' + (v == null || v === '' ? '–' : esc(v)) + '</td>'; }).join('') +
+            '<td>' + esc(x.note || '') + '</td><td><button type="button" class="bt-btn-plain" data-bt="del" data-id="' + esc(x.id) + '" aria-label="Delete the test from ' + esc(x.date) + '">✕</button></td></tr>';
+        }).join('') + '</tbody></table></div>' +
+        '<button type="button" class="bt-btn-plain" data-bt="csv">⬇ Download tests (CSV)</button>';
+    } else html += '<p class="' + CLS.prose + '">No tests logged for this tank yet. Your first saved test appears here, with charts once there are two or more.</p>';
+    r.innerHTML = html; this.bind();
+  };
+  TestLog.prototype.chart = function (p, tests) {
+    var pts = tests.filter(function (x) { return x[p.k] != null && x[p.k] !== ''; });
+    if (pts.length < 2) return '';
+    var W = 260, H = 86, pad = 6, vals = pts.map(function (x) { return +x[p.k]; });
+    var lo = Math.min.apply(null, vals.concat(p.ok ? [p.ok[0]] : [])), hi = Math.max.apply(null, vals.concat(p.ok ? [p.ok[1]] : []));
+    if (hi === lo) { hi += 1; lo -= 1; }
+    var span = hi - lo; lo -= span * 0.1; hi += span * 0.1;
+    var t0 = Date.parse(pts[0].date), t1 = Date.parse(pts[pts.length - 1].date); if (t1 === t0) t1 = t0 + 864e5;
+    function X(d) { return pad + (Date.parse(d) - t0) / (t1 - t0) * (W - 2 * pad); }
+    function Y(v) { return H - pad - (v - lo) / (hi - lo) * (H - 2 * pad); }
+    var band = p.ideal ? '<rect x="0" y="' + Y(p.ideal[1]).toFixed(1) + '" width="' + W + '" height="' + Math.max(1, Y(p.ideal[0]) - Y(p.ideal[1])).toFixed(1) + '" class="bt-band"/>' : '';
+    var line = pts.map(function (x, i) { return (i ? 'L' : 'M') + X(x.date).toFixed(1) + ' ' + Y(+x[p.k]).toFixed(1); }).join(' ');
+    var last = pts[pts.length - 1];
+    return '<figure class="bt-tl-chart"><figcaption>' + esc(p.label) + ' <span>latest ' + esc(last[p.k]) + (p.unit ? ' ' + esc(p.unit) : '') + '</span></figcaption>' +
+      '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + esc(p.label) + ' over ' + pts.length + ' tests, latest ' + esc(last[p.k]) + '">' + band +
+      '<path d="' + line + '" class="bt-line"/>' + pts.map(function (x) { return '<circle cx="' + X(x.date).toFixed(1) + '" cy="' + Y(+x[p.k]).toFixed(1) + '" r="2.6" class="bt-dot"/>'; }).join('') + '</svg></figure>';
+  };
+  TestLog.prototype.bind = function () {
+    var self = this, r = el(this.cfg.mount); if (!r) return;
+    r.onchange = function (e) { if (e.target.getAttribute && e.target.getAttribute('data-bt') === 'tank') { self.active = e.target.value; self.render(); } };
+    r.onsubmit = function (e) {
+      e.preventDefault(); var t = self.tank(); if (!t) return;
+      var f = e.target, rec = { id: Date.now().toString(36) + Math.random().toString(36).slice(2, 5), date: f.date.value || today(), note: f.note.value.trim() }, any = false;
+      self.cfg.params.forEach(function (p) { var v = f[p.k].value; if (v !== '') { rec[p.k] = Math.round(parseFloat(v) * 100) / 100; any = true; } });
+      if (!any) { var m = r.querySelector('.bt-tl-msg'); if (m) m.textContent = 'Enter at least one reading.'; return; }
+      t.tests.push(rec); self.cfg.save(); self.render();
+      var m2 = r.querySelector('.bt-tl-msg'); if (m2) m2.textContent = 'Saved.';
+    };
+    r.onclick = function (e) {
+      var b = e.target.closest ? e.target.closest('[data-bt]') : null; if (!b) return;
+      var a = b.getAttribute('data-bt'), t = self.tank(); if (!t) return;
+      if (a === 'del') { t.tests = t.tests.filter(function (x) { return x.id !== b.getAttribute('data-id'); }); self.cfg.save(); self.render(); }
+      if (a === 'csv') {
+        var cols = ['date'].concat(self.cfg.params.map(function (p) { return p.k; })).concat(['note']);
+        var rows = [cols.join(',')].concat(t.tests.slice().sort(function (a, b) { return a.date < b.date ? -1 : 1; }).map(function (x) { return cols.map(function (k) { return csvCell(x[k]); }).join(','); }));
+        download((self.cfg.app || 'tests') + '-' + (t.name || 'tank').replace(/[^a-z0-9]+/gi, '-').toLowerCase() + '-tests-' + today() + '.csv', rows.join('\n'), 'text/csv');
+      }
+    };
+  };
+  // Least-squares slope per day over tests that have this value, within the last `days`.
+  function slope(tests, k, days) {
+    var end = tests.length ? Date.parse(tests[tests.length - 1].date) : 0;
+    var pts = tests.filter(function (x) { return x[k] != null && x[k] !== '' && end - Date.parse(x.date) <= days * 864e5; });
+    if (pts.length < 3) return null;
+    var xs = pts.map(function (x) { return Date.parse(x.date) / 864e5; }), ys = pts.map(function (x) { return +x[k]; });
+    var n = xs.length, mx = xs.reduce(function (a, b) { return a + b; }, 0) / n, my = ys.reduce(function (a, b) { return a + b; }, 0) / n, num = 0, den = 0;
+    for (var i = 0; i < n; i++) { num += (xs[i] - mx) * (ys[i] - my); den += (xs[i] - mx) * (xs[i] - mx); }
+    return den ? num / den : null;
+  }
+  function lastOf(tests, k) { for (var i = tests.length - 1; i >= 0; i--) if (tests[i][k] != null && tests[i][k] !== '') return tests[i]; return null; }
+
+  // ═══ PHOTO CHECK AND PHOTO PICKS ═══
+  // cfg: { mount, app, picksKey, items: function () -> [{ id, name, sci, kind }],
+  //        lookup: function (item) -> Promise({ status: 'ok'|'missing', source, page, image, credit, note }),
+  //        onPick: function (id, pick|null) }
+  var LIC_OK = /^(cc[ -]?by|cc[ -]?by[ -]?sa|cc0|public domain|pd)/i;
+  function stripHtml(s) { var d = document.createElement('div'); d.innerHTML = s || ''; return (d.textContent || '').replace(/\s+/g, ' ').trim(); }
+  function PhotoCheck(cfg) { this.cfg = cfg; this.rows = []; this.running = false; this.found = {}; }
+  PhotoCheck.prototype.picks = function () { return load(this.cfg.picksKey, {}); };
+  PhotoCheck.prototype.render = function () {
+    var r = el(this.cfg.mount); if (!r) return;
+    var c = this.cfg, picks = this.picks(), np = Object.keys(picks).length, self = this, items = c.items();
+    var html = '<div class="bt-pc-bar"><button type="button" class="' + CLS.btn + ' bt-btn" data-bt="run"' + (this.running ? ' disabled' : '') + '>' + (this.running ? 'Checking…' : '🔎 Run Photo check (' + items.length + ' photos)') + '</button>' +
+      (this.rows.length ? ' <button type="button" class="bt-btn-plain" data-bt="csv">⬇ Download CSV</button>' : '') +
+      ' <span class="bt-pc-msg" role="status">' + (this.msg || '') + '</span></div>';
+    html += '<div class="bt-pc-picks">Your photo picks in this browser: <strong>' + np + '</strong>' +
+      (np ? ' <button type="button" class="bt-btn-plain" data-bt="export">⬇ Export picks (JSON)</button> <button type="button" class="bt-btn-plain" data-bt="clear">Clear picks</button>' : '') +
+      '<div class="bt-pc-hint">Send the exported file in a chat to have your picks built into the guide for every visitor.</div></div>';
+    var list = this.rows.length ? this.rows : items.map(function (it) { return { item: it, status: picks[it.id] ? 'pick' : '', source: picks[it.id] ? 'Your pick' : '' }; });
+    html += '<div class="bt-tl-tablewrap"><table class="' + CLS.table + ' bt-pc-table"><thead><tr><th>Photo</th><th>Name</th><th>Status</th><th>Source</th><th><span class="bt-sr">Find</span></th></tr></thead><tbody>' +
+      list.map(function (row) {
+        var it = row.item, pk = picks[it.id];
+        var img = pk ? pk.src : row.image;
+        return '<tr data-id="' + esc(it.id) + '"><td>' + (img ? '<img src="' + esc(img) + '" alt="" loading="lazy" class="bt-pc-thumb">' : '<span class="bt-pc-none">none</span>') + '</td>' +
+          '<td><strong>' + esc(it.name) + '</strong><div class="bt-pc-sci">' + esc(it.sci || '') + '</div></td>' +
+          '<td>' + (pk ? '⭐ Your pick' : row.status === 'ok' ? '✓ ok' : row.status === 'missing' ? '✖ missing' : row.status === 'error' ? 'could not check' : '–') + '</td>' +
+          '<td class="bt-pc-src">' + esc(pk ? pk.credit : (row.source || '')) + (row.note ? '<div class="bt-pc-sci">' + esc(row.note) + '</div>' : '') + '</td>' +
+          '<td><button type="button" class="bt-btn-plain" data-bt="find" data-id="' + esc(it.id) + '">Find photos</button></td></tr>' +
+          (self.findOpen === it.id ? '<tr class="bt-pc-findrow"><td colspan="5"><div class="bt-pc-find" id="' + c.mount + '-find">' + (self.findHtml || 'Searching…') + '</div></td></tr>' : '');
+      }).join('') + '</tbody></table></div>';
+    r.innerHTML = html; this.bind();
+  };
+  PhotoCheck.prototype.bind = function () {
+    var self = this, r = el(this.cfg.mount);
+    r.onclick = function (e) {
+      var b = e.target.closest ? e.target.closest('[data-bt]') : null; if (!b) return;
+      var a = b.getAttribute('data-bt');
+      if (a === 'run') self.run();
+      else if (a === 'csv') self.csv();
+      else if (a === 'export') download(self.cfg.app + '-photo-picks-' + today() + '.json', JSON.stringify({ app: self.cfg.app, kind: 'photo-picks', version: self.cfg.version || '', date: today(), picks: self.picks() }, null, 2), 'application/json');
+      else if (a === 'clear') { var p = self.picks(); save(self.cfg.picksKey, {}); Object.keys(p).forEach(function (id) { self.cfg.onPick(id, null); }); self.render(); }
+      else if (a === 'find') { var id = b.getAttribute('data-id'); if (self.findOpen === id) { self.findOpen = null; self.render(); } else self.find(id); }
+      else if (a === 'use') {
+        var it = self.found[b.getAttribute('data-k')]; if (!it) return;
+        var picks = self.picks(); picks[self.findOpen] = it; save(self.cfg.picksKey, picks); self.cfg.onPick(self.findOpen, it);
+        self.findOpen = null; self.msg = 'Pick saved for this browser. Reload the page if the card does not update.'; self.render();
+      }
+      else if (a === 'unpick') { var p2 = self.picks(); delete p2[self.findOpen]; save(self.cfg.picksKey, p2); self.cfg.onPick(self.findOpen, null); self.findOpen = null; self.render(); }
+    };
+  };
+  PhotoCheck.prototype.run = function () {
+    var self = this, items = this.cfg.items(), i = 0, out = [];
+    this.running = true; this.rows = []; this.msg = '0 of ' + items.length; this.render();
+    function nextOne() {
+      if (i >= items.length) { self.running = false; self.rows = out; var ok = out.filter(function (x) { return x.status === 'ok'; }).length; self.msg = 'Done: ' + ok + ' of ' + out.length + ' have a photo.'; self.render(); return; }
+      var it = items[i++];
+      Promise.resolve().then(function () { return self.cfg.lookup(it); }).then(function (res) { res = res || { status: 'missing' }; res.item = it; out.push(res); }, function () { out.push({ item: it, status: 'error' }); })
+        .then(function () { self.msg = i + ' of ' + items.length; var m = el(self.cfg.mount) && el(self.cfg.mount).querySelector('.bt-pc-msg'); if (m) m.textContent = self.msg; setTimeout(nextOne, 120); });
+    }
+    nextOne();
+  };
+  PhotoCheck.prototype.csv = function () {
+    var picks = this.picks(), cols = ['id', 'name', 'sci', 'kind', 'status', 'source', 'page', 'image', 'credit', 'note'];
+    var rows = [cols.join(',')].concat(this.rows.map(function (r) {
+      var pk = picks[r.item.id];
+      var v = { id: r.item.id, name: r.item.name, sci: r.item.sci, kind: r.item.kind, status: pk ? 'pick' : r.status, source: pk ? 'Your pick' : r.source, page: pk ? pk.page : r.page, image: pk ? pk.src : r.image, credit: pk ? pk.credit : r.credit, note: r.note || '' };
+      return cols.map(function (k) { return csvCell(v[k]); }).join(',');
+    }));
+    download(this.cfg.app + '-photo-check-' + today() + '.csv', rows.join('\n'), 'text/csv');
+  };
+  PhotoCheck.prototype.find = function (id) {
+    var self = this, it = null;
+    this.cfg.items().some(function (x) { if (x.id === id) { it = x; return true; } return false; });
+    if (!it) return;
+    this.findOpen = id; this.findHtml = 'Searching Wikimedia Commons and Openverse for freely licensed photos…'; this.found = {}; this.render();
+    var q = it.sci || it.name;
+    var commons = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrnamespace=6&gsrlimit=12&gsrsearch=' + encodeURIComponent(q + ' filetype:bitmap') + '&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=480';
+    var ov = 'https://api.openverse.org/v1/images/?page_size=12&license=by,by-sa,cc0,pdm&q=' + encodeURIComponent(q);
+    function get(u) { return fetch(u).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }); }
+    var res = [];
+    Promise.all([
+      get(commons).then(function (j) {
+        var pages = j && j.query && j.query.pages ? Object.keys(j.query.pages).map(function (k) { return j.query.pages[k]; }) : [];
+        pages.forEach(function (p) {
+          var ii = p.imageinfo && p.imageinfo[0]; if (!ii) return; var md = ii.extmetadata || {};
+          var lic = md.LicenseShortName ? md.LicenseShortName.value : ''; if (!LIC_OK.test(lic)) return;
+          var who = stripHtml(md.Artist ? md.Artist.value : '') || 'Unknown author';
+          res.push({ src: ii.thumburl || ii.url, page: ii.descriptionurl, credit: who + ', ' + lic + ', via Wikimedia Commons', title: p.title.replace(/^File:/, ''), from: 'Wikimedia Commons' });
+        });
+      }).catch(function () { /* Commons unreachable */ }),
+      get(ov).then(function (j) {
+        (j && j.results || []).forEach(function (x) {
+          var lic = (x.license === 'cc0' ? 'CC0' : x.license === 'pdm' ? 'Public domain' : 'CC ' + String(x.license || '').toUpperCase() + (x.license_version ? ' ' + x.license_version : ''));
+          res.push({ src: x.thumbnail || x.url, page: x.foreign_landing_url || x.url, credit: (x.creator || 'Unknown author') + ', ' + lic + ', via ' + (x.source || x.provider || 'Openverse'), title: x.title || '', from: 'Openverse: ' + (x.source || x.provider || '') });
+        });
+      }).catch(function () { /* Openverse unreachable */ })
+    ]).then(function () {
+      self.found = {};
+      res.forEach(function (x, k) { self.found[k] = x; });
+      var pk = self.picks()[id];
+      self.findHtml = (res.length ? '<div class="bt-pc-grid">' + res.map(function (x, k) {
+        return '<figure class="bt-pc-cand"><img src="' + esc(x.src) + '" alt="' + esc(x.title) + '" loading="lazy"><figcaption>' + esc(x.credit) + ' · <a href="' + esc(x.page) + '" target="_blank" rel="noopener">source ↗</a></figcaption>' +
+          '<button type="button" class="' + CLS.btn + ' bt-btn" data-bt="use" data-k="' + k + '">Use this photo</button></figure>';
+      }).join('') + '</div>' : '<p>No freely licensed photos found (or the photo services could not be reached).</p>') +
+        (pk ? '<button type="button" class="bt-btn-plain" data-bt="unpick">Remove my pick for this one</button>' : '');
+      self.render();
+    });
+  };
+
+  return { setClasses: setClasses, esc: esc, load: load, save: save, today: today, download: download, shuffle: shuffle, medalSVG: medalSVG,
+    Quiz: Quiz, TestLog: TestLog, PhotoCheck: PhotoCheck, slope: slope, lastOf: lastOf };
+})();
+
+// ═════════════════════════════════════════════════════════════════
+// V1.8 (Dec 2026): Quiz levels, Water test log, Dosing calculator,
+// Medication safety, Help and FAQ, Sources, Photo check and photo
+// picks, Freshwater Handbook links. Uses the shared BT kit above.
+// ═════════════════════════════════════════════════════════════════
+var SS18_PICKS_KEY = 'ss_photopicks_v1';
+var SS18_QUIZ_KEY = 'ss_quizlevels_v1';
+var SS18_DOSE_KEY = 'ss_dose_v1';
+
+// Photo picks made in this browser win over built-in and online photos.
+(function () {
+  var picks = BT.load(SS18_PICKS_KEY, {});
+  Object.keys(picks).forEach(function (slug) {
+    var p = picks[slug];
+    if (p && p.src) SS_PHOTO_OVERRIDES[slug] = { src: p.src, credit: p.credit || '', link: p.page || '' };
+  });
+})();
+
+// ── The Freshwater Handbook: same species, broader tank view ──
+var SS18_FH = 'https://beneathtrees.org/Freshwater_Handbook/#/';
+var SS18_FH_MAP = {
+  'neocaridina-davidi': 'fish/db/cherry-shrimp', 'ghost-shrimp': 'fish/db/ghost-shrimp', 'ghost-shrimp-breeding': 'fish/db/ghost-shrimp',
+  'bamboo-shrimp': 'fish/db/bamboo-shrimp', 'bamboo-shrimp-breeding': 'fish/db/bamboo-shrimp',
+  'java-moss': 'plants/db/java-moss', 'christmas-moss': 'plants/db/christmas-moss', 'flame-moss': 'plants/db/flame-moss',
+  'subwassertang': 'plants/db/subwassertang', 'hornwort': 'plants/db/hornwort', 'guppy-grass': 'plants/db/guppy-grass',
+  'rotala-rotundifolia': 'plants/db/rotala', 'anubias': 'plants/db/anubias', 'java-fern': 'plants/db/java-fern',
+  'amazon-sword': 'plants/db/amazon-sword', 'water-sprite': 'plants/db/water-sprite',
+  'ember-tetra': 'fish/db/ember-tetra', 'chili-rasbora': 'fish/db/chili-rasbora', 'celestial-pearl-danio': 'fish/db/galaxy',
+  'otocinclus': 'fish/db/otocinclus', 'pygmy-corydoras': 'fish/db/pygmy-cory', 'endlers-livebearer': 'fish/db/endler',
+  'sparkling-gourami': 'fish/db/sparkling-gourami', 'honey-gourami': 'fish/db/honey-gourami', 'betta': 'fish/db/betta',
+  'neon-tetra': 'fish/db/neon-tetra', 'goldfish': 'fish/db/fancy-goldfish', 'angelfish': 'fish/db/angelfish',
+  'assassin-snail': 'fish/db/assassin', 'planaria': 'critters/planaria'
+};
+function ss18FhLink(card, linksEl) {
+  if (!linksEl || !card) return;
+  var r = SS18_FH_MAP[card.slug];
+  if (!r) return;
+  var a = document.createElement('a');
+  a.className = 'ss-link-btn';
+  a.href = SS18_FH + r;
+  a.target = '_blank';
+  a.rel = 'noopener';
+  a.innerHTML = '&#128032; In The Freshwater Handbook &#8599;';
+  linksEl.appendChild(a);
+}
+
+// ── Page shells (rendered once at start; tools fill their mounts) ──
+function renderSs18Quiz() {
+  return '<div class="page-body">' +
+    '<div class="highlight-box water reveal">Five levels, from first tank to colony keeper. Each round draws 10 questions from the level. Score 8 to pass and open the next level; 9 earns silver and a perfect 10 earns gold. Every answer explains itself, and progress stays in this browser.</div>' +
+    '<div class="bt-qz" id="ss18Quiz"></div>' +
+    '<div class="info-card reveal"><div class="info-card-title">Prefer pictures?</div><div class="info-card-body">The photo quiz shows a real photo and asks which shrimp, plant or tank mate it is. <button type="button" class="ss-link-btn" onclick="ssQuizOpen()">&#127919; Open the photo quiz</button></div></div>' +
+    '</div>';
+}
+function renderSs18TestLog() {
+  return '<div class="page-body">' +
+    '<div class="highlight-box water reveal">Log each water test for each tank in My Shelf. The charts show your trend against the ideal band from the Water Parameters page, and the warnings look for the slow drifts that cause failed molts: falling GH, swinging pH, rising TDS and nitrate.</div>' +
+    '<div class="bt-tl" id="ss18TestLog"></div>' +
+    '<p class="prose reveal">Readings and warnings use this guide\'s Neocaridina ranges. If you keep Caridina or Bamboo Shrimp, read the species notes on Species Profiles for their ranges. Everything stays on this device; download a CSV to keep a copy.</p>' +
+    '</div>';
+}
+function renderSs18Dose() {
+  return '<div class="page-body">' +
+    '<div class="highlight-box water reveal">Work out how much remineralizer, buffer or conditioner to add for a water change. Rates come from each product\'s label (linked on the Sources page). Always check your own label, dissolve powders fully, and test the mixed water before it goes in the tank.</div>' +
+    '<div class="eval-step reveal"><div class="eval-step-title"><span class="eval-step-num">1</span>Product</div>' +
+      '<div class="tool-row"><label class="tool-label" for="ss18DoseProd">Product</label><select class="tool-select" id="ss18DoseProd"></select></div>' +
+      '<div id="ss18DoseCustom"></div>' +
+      '<div class="tool-note" id="ss18DoseNote"></div></div>' +
+    '<div class="eval-step reveal"><div class="eval-step-title"><span class="eval-step-num">2</span>Water</div>' +
+      '<div class="tool-row"><label class="tool-label" for="ss18DoseVol">Water volume</label><div class="tool-input-group"><input class="tool-input" id="ss18DoseVol" type="number" min="0.1" step="0.5" value="5"><select class="tool-select" id="ss18DoseUnit" aria-label="Volume unit"><option value="gal">US gal</option><option value="L">liters</option></select></div></div>' +
+      '<div class="tool-row" id="ss18DoseStartRow"><label class="tool-label" for="ss18DoseStart">Starting value</label><div class="tool-input-group"><input class="tool-input" id="ss18DoseStart" type="number" min="0" step="0.5" value="0"><span class="tool-unit" id="ss18DoseStartU">dGH</span></div></div>' +
+      '<div class="tool-row" id="ss18DoseTargetRow"><label class="tool-label" for="ss18DoseTarget">Target value</label><div class="tool-input-group"><input class="tool-input" id="ss18DoseTarget" type="number" min="0" step="0.5" value="7"><span class="tool-unit" id="ss18DoseTargetU">dGH</span></div></div>' +
+    '</div>' +
+    '<div class="tool-result" id="ss18DoseResult" role="status" aria-live="polite">--</div>' +
+    '<div class="info-card reveal"><div class="info-card-title">Remineralizing RO water for Neocaridina</div><div class="info-card-body">Aim for GH 6–8 and KH 2–5 (TDS about 200–250 ppm). A GH/KH+ product like Salty Shrimp GH/KH+ raises both together; a GH-only product (Salty Shrimp Bee Shrimp GH+, Seachem Equilibrium) raises GH with little or no KH, which suits Caridina better. Mix new water to match the tank, not higher, so each water change is gentle.</div></div>' +
+    '</div>';
+}
+function renderSs18Meds() {
+  var rows = [
+    ['Copper (most ich and velvet treatments, some algaecides and plant fertilizers)', 'bad', 'Lethal', 'Most invertebrates do not survive copper treatment, and copper can linger in substrate and silicone after the course. Check every label for "copper" or "Cu" before it goes near a shrimp tank.', 'ifas'],
+    ['Diflubenzuron and other chitin blockers (anchor worm and "crustacean parasite" treatments)', 'bad', 'Lethal', 'These are made to kill crustaceans by stopping them building new shell. Shrimp are crustaceans.', 'bsava'],
+    ['Organophosphates and insecticides (trichlorfon, flea and tick products, bug sprays)', 'bad', 'Lethal', 'Insecticides kill arthropods, and shrimp are arthropods. Keep sprays, flea treatments and smoke away from the tank and wash hands before working in it.', ''],
+    ['Malachite green and formalin (many ich mixes)', 'warn', 'Avoid in the shrimp tank', 'Shrimp losses are often reported, and many of these mixes also contain copper. Labels vary, so treat fish in a separate hospital tank instead.', 'bsava'],
+    ['Antibiotics (erythromycin, tetracyclines and others)', 'warn', 'Treat fish elsewhere', 'Rarely needed for shrimp, and they can damage the filter bacteria a shrimp tank depends on. Move sick fish to a hospital tank.', ''],
+    ['Fenbendazole (Panacur and similar)', 'warn', 'Caution', 'Used against planaria and hydra. Lethal to snails; shrimp usually tolerate a correct dose, but a large die-off of pests can foul the water. Remove snails first and watch ammonia.', 'fc'],
+    ['Betel nut extract (No-Planaria)', 'ok', 'Generally shrimp-safe', 'The usual planaria and hydra treatment in shrimp tanks. It kills snails, so move any you want to keep.', ''],
+    ['Salt (sodium chloride)', 'warn', 'Short dips only', 'A brief salt dip is a common treatment for Vorticella on one shrimp. Do not add salt to the whole tank for Neocaridina.', ''],
+    ['Hydrogen peroxide', 'warn', 'Spot use only', 'Sometimes used to spot-treat algae with the filter off. Tank-wide doses can kill shrimp and filter bacteria.', ''],
+    ['Liquid carbon (glutaraldehyde products)', 'warn', 'Caution', 'Usually tolerated at the label dose, but overdosing is a common cause of sudden shrimp deaths.', ''],
+    ['Water conditioner (Seachem Prime and similar)', 'ok', 'Safe at label dose', 'Removes chlorine and chloramine and detoxifies ammonia. Needed for every tap water change.', 'prime'],
+    ['Remineralizers (GH/KH products)', 'ok', 'Safe when mixed into new water', 'Dose into the change water, never straight into the tank, and change hardness slowly. See the Dosing Calculator.', 'salty']
+  ];
+  var cls = { bad: 'ss18-bad', warn: 'ss18-warn', ok: 'ss18-ok' };
+  return '<div class="page-body">' +
+    '<div class="highlight-box gold reveal"><strong>The safe default:</strong> never medicate a shrimp tank for a fish problem. Move the fish to a hospital tank. Most shrimp problems are water problems, and the fix is a test kit and a gentle water change, not a bottle.</div>' +
+    '<p class="prose reveal">This table is about what is safe to have in a shrimp tank, not how much to use. It gives no doses on purpose: follow the product label, and when a label says "not safe for invertebrates", believe it. Ingredients change, so read the label of the bottle you actually own.</p>' +
+    '<table class="data-table reveal ss18-meds"><thead><tr><th>Ingredient or product type</th><th>Shrimp tank</th><th>Why</th></tr></thead><tbody>' +
+    rows.map(function (r) {
+      return '<tr><td><strong>' + r[0] + '</strong></td><td><span class="ss18-pill ' + cls[r[1]] + '">' + r[2] + '</span></td><td>' + r[3] + (r[4] ? ' <a href="#sources" class="ss18-cite" aria-label="Source on the Sources page">[source]</a>' : '') + '</td></tr>';
+    }).join('') +
+    '</tbody></table>' +
+    '<div class="info-card reveal"><div class="info-card-title">Hidden copper</div><div class="info-card-body">Copper turns up where you do not expect it: some plant fertilizers, old copper pipes feeding a tap, algae treatments and secondhand tanks that were once treated. If shrimp die soon after a new product or a secondhand tank, suspect copper first. A copper test kit is cheap insurance.</div></div>' +
+    '<div class="info-card reveal"><div class="info-card-title">Before any treatment</div><div class="info-card-body">Test ammonia, nitrite, nitrate, GH, KH and temperature, and look at the Molt &amp; Health and Troubleshooting pages. A failed molt, a sudden death after a water change or a slow die-off almost always has a water cause.</div></div>' +
+    '</div>';
+}
+function renderSs18Help() {
+  var faq = [
+    ['Where is my information stored?', 'Everything you enter (My Shelf tanks, broods, water tests, quiz progress, photo picks and the theme) stays in this browser on this device. Nothing is sent anywhere. Clearing your browser data erases it, so use the CSV and JSON downloads to keep copies.'],
+    ['Does the guide work offline?', 'The pages, tools and quiz work offline once loaded. Photos and the Wikipedia summaries need a connection the first time, and are cached after that.'],
+    ['How do I share a species card?', 'Open a card (tap any species name with a camera icon) and use Share this card. The link opens the same card for anyone.'],
+    ['What is a photo pick?', 'If a card shows the wrong photo, or none, run the Photo check below and use Find photos to choose a freely licensed photo from Wikimedia Commons or Openverse. Your pick shows on that card in this browser right away. Export your picks and send the file in so they can be built into the guide for everyone.'],
+    ['Why do numbers differ between pages?', 'They should not. This guide uses one set of ranges for Neocaridina: ideal pH 7.0–7.6, GH 6–8, KH 2–5, TDS 200–250 ppm and 68–74°F, with safe limits of pH 6.5–8.0, GH 4–12, KH 1–8, TDS 150–300 ppm and 65–78°F. If you find a page that disagrees, please report it.'],
+    ['How do I reset the quiz?', 'At the bottom of the Quiz page, tap Reset quiz progress twice. It clears levels, medals and titles but keeps the name on your certificate.'],
+    ['Something looks wrong', 'Please report errors, broken photos or outdated product names through beneathtrees.org. Corrections are checked against sources before they go in.']
+  ];
+  return '<div class="page-body">' +
+    '<h2 class="section-heading reveal">Using this guide</h2>' +
+    '<div class="faq-list reveal">' + faq.map(function (f) {
+      return '<div class="faq-item"><button type="button" class="faq-question" onclick="toggleFaq(this)">' + f[0] + '<span class="faq-chevron" aria-hidden="true">&#9660;</span></button><div class="faq-answer"><div class="faq-answer-inner">' + f[1] + '</div></div></div>';
+    }).join('') + '</div>' +
+    '<h2 class="section-heading reveal">Photo check</h2>' +
+    '<p class="prose reveal">Checks every species card for a photo and lists where it came from. Download the CSV to review, and use Find photos to fix a missing or wrong one.</p>' +
+    '<div class="bt-pc" id="ss18PhotoCheck"></div>' +
+    '</div>';
+}
+var SS18_SOURCES = [
+  { key: 'salty', t: 'SaltyShrimp Shrimp Mineral GH/KH+ (product page and label dosage)', u: 'https://www.aquasabi.com/SaltyShrimp-Shrimp-Mineral-GH-KH', n: 'Raises GH and KH at about 2:1; about 2 g per 10 L gives GH about 6, KH about 3.' },
+  { key: 'salty2', t: 'SaltyShrimp GH/KH+ dosage (retailer copy of the label)', u: 'https://www.azaqua.nl/en/garnalen-producten/shrimp-mineral-ghkh', n: 'GH 6, KH 3, about 300 µS.' },
+  { key: 'equil', t: 'Seachem Equilibrium dosing instructions', u: 'https://seachem.zendesk.com/hc/en-us/articles/115000196774-Info-Seachem-Equilibrium-Dosing-Instructions', n: '16 g per 80 L raises GH by 3 dH.' },
+  { key: 'prime', t: 'Seachem Prime', u: 'https://www.seachem.com/prime.php', n: 'Label dose: 5 mL per 200 L (50 US gal).' },
+  { key: 'ifas', t: 'Yanong, Use of Copper in Marine Aquaculture and Aquarium Systems (UF/IFAS FA165)', u: 'https://ask.ifas.ufl.edu/publication/FA165', n: 'Copper is lethal for most invertebrates.' },
+  { key: 'bsava', t: 'BSAVA Formulary: exotic pet medication vendors table', u: 'https://www.bsavalibrary.com/content/formulary/backmatter/exotic-petsvendors', n: 'Lists diflubenzuron and copper products as not safe for invertebrates.' },
+  { key: 'tpp', t: 'That Pet Place, Active Ingredients Part 2: Anti-Parasitics', u: 'https://www.thatpetplace.com/articles/active-ingredients-part-2-antiparasitics', n: 'Most antiparasitics can harm invertebrates; copper residue.' },
+  { key: 'fc', t: 'Fenbendazole for invertebrates (FurryCritter Network)', u: 'https://www.furrycritter.com/pages/pharma/invertebrates/fenbendazole_shrimp_safe.htm', n: 'Shrimp usually tolerate a correct dose; lethal to snails.' },
+  { key: 'dobkin', t: 'Dobkin, Larval development of Palaemonetes paludosus (Crustaceana 6, 1963)', u: 'https://doi.org/10.1163/156854063x00336', n: 'Abbreviated freshwater larval development of the ghost shrimp.' },
+  { key: 'fao', t: 'Dobkin, larval development of caridean shrimps (FAO)', u: 'https://www.fao.org/4/AC741T/AC741T24.htm', n: 'P. paludosus has abbreviated or direct development.' },
+  { key: 'adw', t: 'Animal Diversity Web: Palaemonetes paludosus', u: 'https://animaldiversity.org/accounts/Palaemonetes_paludosus/', n: 'Range, habitat and adult size (up to about 50 mm).' },
+  { key: 'wneo', t: 'Wikipedia: Neocaridina davidi', u: 'https://en.wikipedia.org/wiki/Neocaridina_davidi', n: '' },
+  { key: 'wghost', t: 'Wikipedia: Palaemon paludosus', u: 'https://en.wikipedia.org/wiki/Palaemon_paludosus', n: 'Current genus Palaemon (formerly Palaemonetes).' },
+  { key: 'wanen', t: 'Wikipedia: Anentome helena (assassin snail)', u: 'https://en.wikipedia.org/wiki/Anentome_helena', n: '' },
+  { key: 'wfrog', t: 'Wikipedia: Hydrocharis laevigata (Amazon frogbit)', u: 'https://en.wikipedia.org/wiki/Hydrocharis_laevigata', n: '' },
+  { key: 'wmyst', t: 'Wikipedia: Pomacea diffusa (mystery snail)', u: 'https://en.wikipedia.org/wiki/Pomacea_diffusa', n: '' },
+  { key: 'wsub', t: 'Wikipedia: Lomariopsis lineata (subwassertang)', u: 'https://en.wikipedia.org/wiki/Lomariopsis_lineata', n: 'A fern known in the hobby by its gametophyte.' },
+  { key: 'pfk', t: 'Practical Fishkeeping', u: 'https://www.practicalfishkeeping.co.uk/', n: 'Species care articles, including Bamboo Shrimp lifespan.' }
+];
+function renderSs18Sources() {
+  return '<div class="page-body">' +
+    '<p class="prose reveal">The main sources checked for the December 2026 fact-check, the Medication Safety table and the Dosing Calculator. Photos are credited on each card; Wikipedia summaries on cards are under CC BY-SA 4.0.</p>' +
+    '<ol class="ss18-sources reveal">' + SS18_SOURCES.map(function (s) {
+      return '<li id="src-' + s.key + '"><a href="' + s.u + '" target="_blank" rel="noopener">' + BT.esc(s.t) + ' &#8599;</a>' + (s.n ? '<div class="ss18-src-note">' + BT.esc(s.n) + '</div>' : '') + '</li>';
+    }).join('') + '</ol>' +
+    '<div class="info-card reveal"><div class="info-card-title">About this guide</div><div class="info-card-body">The Shrimp Shelf is a hobbyist reference from beneathtrees.org. It is checked against the sources above, but it is not veterinary advice. Version <span class="ss18-ver"></span>.</div></div>' +
+    '</div>';
+}
+
+// ── Quiz levels ──
+var SS18_LEVELS = [
+  { name: 'First Tank', diff: 'Beginner', title: 'Shrimplet', qs: [
+    { q: 'Which shrimp is the classic beginner species in this guide?', a: 'Neocaridina davidi (Cherry Shrimp and its color forms)', w: ['Caridina cantonensis (Crystal Red)', 'Atyopsis moluccensis (Bamboo Shrimp)', 'Macrobrachium (Whisker Shrimp)'], why: 'Neocaridina are hardy, breed in freshwater and handle a wide range of tap water.', link: 'species' },
+    { q: 'What is the smallest tank this guide recommends for Neocaridina?', a: '5 gallons', w: ['1 gallon', '2.5 gallons', '20 gallons'], why: 'Five gallons is the minimum; bigger tanks are more stable.', link: 'setup' },
+    { q: 'Why must a tank be cycled before shrimp go in?', a: 'So bacteria can turn toxic ammonia and nitrite into nitrate', w: ['So the water turns slightly green', 'So the substrate releases minerals', 'So the heater can settle at temperature'], why: 'A cycled tank reads 0 ammonia and 0 nitrite all the time.', link: 'setup' },
+    { q: 'Which filter is safest for shrimplets?', a: 'A sponge filter (or an intake covered by sponge)', w: ['An uncovered canister intake', 'A powerhead with no guard', 'No filter at all'], why: 'Baby shrimp are sucked into bare intakes. Sponges also grow biofilm to graze.', link: 'setup' },
+    { q: 'What do shrimp actually spend most of the day eating?', a: 'Biofilm growing on every surface', w: ['Live fish fry', 'Floating plants', 'Only the pellets you feed'], why: 'Biofilm is the real foundation of a shrimp diet; prepared food is a supplement.', link: 'feeding' },
+    { q: 'What should you do with a shed shell (molt) you find in the tank?', a: 'Leave it; shrimp eat it to recover calcium', w: ['Remove it at once, it is a dead shrimp', 'Crush it into the filter', 'Feed it to fish'], why: 'A molt looks like a dead shrimp but it is a calcium-rich resource.', link: 'health' },
+    { q: 'Which substrate type does this guide recommend for Neocaridina by default?', a: 'Inert substrate such as gravel or sand', w: ['Active aqua soil', 'Coral sand', 'Crushed shells only'], why: 'Active soils lower pH and KH and are made for soft-water Caridina.', link: 'setup' },
+    { q: 'Which of these is a bad idea when feeding shrimp?', a: 'Feeding more than they finish in a few hours', w: ['Feeding a small amount', 'Skipping a day now and then', 'Using a feeding dish'], why: 'Leftover food fouls the water. Shrimp graze all day and need little.', link: 'feeding' },
+    { q: 'What does a water conditioner like Seachem Prime do?', a: 'Removes chlorine and chloramine and detoxifies ammonia', w: ['Raises GH for molting', 'Lowers temperature', 'Feeds biofilm'], why: 'Tap water needs conditioning before every water change.', link: 'gear' },
+    { q: 'How should shrimp be added to a new tank?', a: 'Drip acclimate slowly over an hour or more', w: ['Pour the bag straight in', 'Net them in after 30 seconds', 'Add them to a bucket of tap water first'], why: 'Sudden changes in GH, TDS and temperature cause failed molts and deaths.', link: 'setup' },
+    { q: 'What is "the golden rule" of shrimp water in this guide?', a: 'Stability beats perfection', w: ['Lower pH is always better', 'Change all the water weekly', 'Higher temperature means more babies'], why: 'A steady tank is far safer than one that swings, even inside the ideal ranges.', link: 'species' },
+    { q: 'Which tank mate is generally safest with shrimp?', a: 'Otocinclus', w: ['Angelfish', 'Goldfish', 'Betta in a tiny tank'], why: 'Otocinclus graze algae and ignore shrimp of all sizes.', link: 'compatibility' }
+  ] },
+  { name: 'Water Chemistry', diff: 'Intermediate', title: 'Water Watcher', qs: [
+    { q: 'What is the ideal GH range for Neocaridina in this guide?', a: '6–8 dGH', w: ['0–2 dGH', '15–20 dGH', '25–30 dGH'], why: 'GH supplies calcium and magnesium for shells. The safe range is 4–12.', link: 'parameters' },
+    { q: 'What does KH mainly do?', a: 'Buffers pH so it stays stable', w: ['Feeds plants', 'Supplies calcium for shells', 'Measures ammonia'], why: 'Carbonate hardness resists pH swings. Ideal for Neocaridina is 2–5 dKH.', link: 'parameters' },
+    { q: 'What is the ideal pH for Neocaridina?', a: 'About 7.0–7.6', w: ['About 5.0–5.5', 'About 8.5–9.0', 'Exactly 6.0'], why: 'Neocaridina tolerate 6.5–8.0 but do best near neutral to slightly alkaline.', link: 'parameters' },
+    { q: 'What does a TDS meter measure?', a: 'All dissolved substances in ppm', w: ['Only ammonia', 'Dissolved oxygen', 'Water temperature'], why: 'TDS rises with minerals and waste. Ideal for Neocaridina is 200–250 ppm.', link: 'parameters' },
+    { q: 'What is the ideal temperature range for Neocaridina?', a: '68–74°F', w: ['55–60°F', '80–86°F', '88–92°F'], why: 'Safe limits are 65–78°F. Warmer speeds breeding but shortens life.', link: 'parameters' },
+    { q: 'Above what temperature does this guide say heat stress begins?', a: '78°F', w: ['65°F', '70°F', '72°F'], why: 'Warm water holds less oxygen. Above 82°F mass deaths become likely.', link: 'parameters' },
+    { q: 'Pure RO or distilled water has a GH of about...', a: '0', w: ['7', '15', 'The same as tap water'], why: 'RO water must be remineralized before it is safe for shrimp.', link: 'dosing' },
+    { q: 'Why top off evaporated water with plain RO or dechlorinated water rather than remineralized water?', a: 'Evaporation leaves minerals behind, so adding more raises TDS and GH', w: ['Remineralized water evaporates faster', 'Shrimp need lower GH over time', 'It does not matter'], why: 'Only water evaporates; the minerals stay and concentrate.', link: 'parameters' },
+    { q: 'Ammonia and nitrite in a healthy cycled tank should read...', a: '0 and 0', w: ['0.5 and 0.5', '2 and 1', 'Anything below 5'], why: 'Any ammonia or nitrite means the cycle or the bioload has a problem.', link: 'parameters' },
+    { q: 'Which is the gentlest way to change GH?', a: 'Small changes spread over several water changes', w: ['One big dose straight into the tank', 'A 90% water change', 'Add baking soda'], why: 'Sudden hardness changes during pre-molt cause failed molts.', link: 'parameters' },
+    { q: 'Which product type raises KH but not GH?', a: 'Baking soda (sodium bicarbonate)', w: ['Seachem Equilibrium', 'Salty Shrimp Bee Shrimp GH+', 'Indian almond leaves'], why: 'Bicarbonate adds carbonate hardness only. GH needs calcium and magnesium.', link: 'dosing' },
+    { q: 'What is the usual target for nitrate in a shrimp tank?', a: 'Under about 10–20 ppm', w: ['Over 80 ppm', 'Exactly 0 always', 'It does not matter for shrimp'], why: 'High nitrate stresses shrimp over time; regular small water changes keep it low.', link: 'parameters' }
+  ] },
+  { name: 'Molting and Health', diff: 'Intermediate', title: 'Molt Minder', qs: [
+    { q: 'What is the "White Ring of Death" (WROD)?', a: 'A failed molt where a white ring shows between head and body', w: ['A bacterial ring on the glass', 'A sign the shrimp is berried', 'A normal stage before every molt'], why: 'The shrimp cannot free itself from the old shell.', link: 'health' },
+    { q: 'What is the most preventable cause of failed molts?', a: 'Low GH', w: ['Too many plants', 'Too much light', 'Feeding vegetables'], why: 'Keep GH at 6–8 and never below 4, and change it slowly.', link: 'health' },
+    { q: 'A shrimp is stuck mid-molt. What should you do?', a: 'Leave it alone and keep others from stressing it', w: ['Pull the shell off gently', 'Add salt to the tank', 'Raise the temperature fast'], why: 'Forcing a molt almost always causes fatal injury.', link: 'health' },
+    { q: 'Many shrimp die within hours after a water change. Suspect first...', a: 'A big parameter change, chlorine or chloramine, or copper', w: ['Too few plants', 'Old age', 'Too much biofilm'], why: 'Mass deaths point to the water: test immediately and check what went in.', link: 'troubleshooting' },
+    { q: 'Milky, opaque shrimp bodies are often caused by...', a: 'A microsporidian parasite (Milky Disease)', w: ['Overfeeding vegetables', 'A healthy molt', 'Too much light'], why: 'Often blamed on bacteria, but many cases are microsporidian. There is no reliable cure: remove affected shrimp.', link: 'health' },
+    { q: 'White fuzzy tufts on a shrimp\'s shell are usually...', a: 'Vorticella, an opportunistic protozoan', w: ['Eggs', 'Baby shrimp', 'Biofilm being stored'], why: 'Vorticella spreads in poor water. A brief salt dip is the usual treatment.', link: 'health' },
+    { q: 'Which metal is deadly to shrimp even at low levels?', a: 'Copper', w: ['Iron in plant fertilizer at label dose', 'Calcium', 'Magnesium'], why: 'Check every medication and fertilizer label for copper.', link: 'meds' },
+    { q: 'A fish in your shrimp tank has ich. Best plan?', a: 'Treat the fish in a separate hospital tank', w: ['Dose copper in the shrimp tank', 'Dose malachite green in the shrimp tank', 'Add salt to the shrimp tank'], why: 'Most ich treatments are unsafe for shrimp.', link: 'meds' },
+    { q: 'What do anchor worm treatments with diflubenzuron do to shrimp?', a: 'Kill them, because they block shell building', w: ['Nothing', 'Help them molt', 'Turn them red'], why: 'Anchor worms are crustaceans, and so are shrimp.', link: 'meds' },
+    { q: 'What usually treats planaria in a shrimp tank?', a: 'A betel nut extract product such as No-Planaria', w: ['Copper', 'Raising temperature to 90°F', 'Turning off the filter for a week'], why: 'It is generally shrimp-safe but kills snails, so move snails out first.', link: 'meds' },
+    { q: 'Spinning or corkscrew swimming is an emergency sign of...', a: 'Ammonia poisoning, copper or neurological stress', w: ['Mating', 'A normal molt', 'Happiness'], why: 'Do an emergency water change and test immediately.', link: 'health' },
+    { q: 'Lethargy with perfect water test results often means...', a: 'Pre-molt (normal)', w: ['The shrimp is male', 'The tank is too clean', 'It needs copper'], why: 'Shrimp hide and stop eating before a molt.', link: 'health' }
+  ] },
+  { name: 'Breeding and Colony', diff: 'Advanced', title: 'Colony Keeper', qs: [
+    { q: 'What is a "saddle"?', a: 'Yellow-green developing eggs visible behind the head of a female', w: ['A molt that failed', 'The male\'s color patch', 'A piece of driftwood shrimp sit on'], why: 'A saddled female is close to being ready to mate.', link: 'breeding' },
+    { q: 'What is a "mating swarm"?', a: 'Males racing around the tank after a female molts', w: ['Shrimp fleeing a predator', 'Shrimp eating together', 'Babies hatching'], why: 'It follows a female\'s molt, when she releases pheromones.', link: 'breeding' },
+    { q: 'About how long does a berried Neocaridina carry eggs before they hatch?', a: 'About 30 days (25–35)', w: ['About 3 days', 'About 90 days', 'About 6 months'], why: 'My Shelf counts down from 30 days by default.', link: 'breeding' },
+    { q: 'Neocaridina babies hatch as...', a: 'Tiny complete shrimp (no larval stage)', w: ['Free-swimming larvae that need brackish water', 'Eggs that float', 'Worm-like larvae'], why: 'Direct development is why they breed so easily in freshwater.', link: 'breeding' },
+    { q: 'Below what temperature does breeding slow dramatically?', a: '68°F', w: ['75°F', '80°F', '55°F'], why: 'Breeding slows below 68°F and stops below about 65°F.', link: 'breeding' },
+    { q: 'What is the usual first reason a new colony is not breeding?', a: 'The tank is too new (under about 3 months)', w: ['Too many plants', 'Too much biofilm', 'Water is too stable'], why: 'Colonies settle and start breeding as a tank matures.', link: 'breeding' },
+    { q: 'Why do Bamboo Shrimp almost never breed in home tanks?', a: 'Their larvae need estuarine (brackish) conditions and plankton', w: ['They are all male', 'They need snow', 'They only breed in groups of 100'], why: 'Nearly all Bamboo Shrimp sold are wild-caught. Focus on keeping them well.', link: 'breeding' },
+    { q: 'How do ghost shrimp larvae develop, according to Dobkin\'s 1963 study?', a: 'In freshwater, with a shortened larval stage', w: ['Only in seawater', 'Inside the mother for a year', 'As complete adults straight from the egg'], why: 'They need no salt, but the tiny larvae need fine food and a tank with no adults or filter intakes.', link: 'breeding' },
+    { q: 'What does "culling" mean in a color colony?', a: 'Removing shrimp with off-color to keep the line strong', w: ['Feeding the colony', 'Moving all shrimp to a new tank', 'Breaking up moss'], why: 'Culls can go to a separate tank; mixed colors drift back toward brown.', link: 'breeding' },
+    { q: 'Mixed Neocaridina color forms bred together usually produce...', a: 'Wild-type brown or clear offspring over time', w: ['Rainbow shrimp', 'Only red shrimp', 'Sterile shrimp'], why: 'Keep one color per tank to hold the line.', link: 'breeding' },
+    { q: 'What is "grading" (Sakura, Fire Red, Painted)?', a: 'A description of color density and coverage', w: ['A different species', 'A different care level', 'The shrimp\'s age'], why: 'Grades look different but need identical care.', link: 'species' },
+    { q: 'Where do shrimplets do best in their first weeks?', a: 'In dense moss, where biofilm is richest', w: ['In open water near the filter', 'On bare glass', 'At the surface'], why: 'Moss gives refuge and constant food.', link: 'plants' }
+  ] },
+  { name: 'Master Keeper', diff: 'Expert', title: 'Shrimp Master', qs: [
+    { q: 'What is the current scientific name of the ghost shrimp?', a: 'Palaemon paludosus', w: ['Palaemonetes kadiakensis', 'Neocaridina davidi', 'Atya gabonensis'], why: 'Palaemonetes was merged into Palaemon; older books use Palaemonetes paludosus.', link: 'species' },
+    { q: 'What is the assassin snail\'s current scientific name?', a: 'Anentome helena', w: ['Clea helena', 'Pomacea diffusa', 'Neritina natalensis'], why: 'It was long sold as Clea helena.', link: 'compatibility' },
+    { q: 'Subwassertang is...', a: 'The gametophyte stage of a fern (Lomariopsis)', w: ['A liverwort', 'A true moss', 'An alga'], why: 'It was long called a liverwort, but DNA work placed it as a fern gametophyte.', link: 'plants' },
+    { q: 'Using the Salty Shrimp GH/KH+ label, about how much raises 10 L of RO water to GH 6?', a: 'About 2 g (one level scoop)', w: ['About 20 g', 'About 0.2 g', 'One tablespoon'], why: 'That is about 0.33 g per 10 L for each 1 dGH.', link: 'dosing' },
+    { q: 'Seachem Equilibrium at 16 g per 80 L raises GH by about...', a: '3 dGH', w: ['1 dGH', '10 dGH', '0.3 dGH'], why: 'It raises GH with no KH, so pair it with a KH source for Neocaridina.', link: 'dosing' },
+    { q: 'Why are active aqua soils risky for Neocaridina?', a: 'They lower pH and KH, which suits soft-water Caridina', w: ['They raise pH above 9', 'They contain copper', 'They float'], why: 'With Neocaridina you need to watch pH and KH closely.', link: 'setup' },
+    { q: 'Fan-feeding Bamboo Shrimp need...', a: 'Steady moderate flow and fine suspended food', w: ['Still water and pellets on the floor', 'Brackish water', 'Bright sun'], why: 'Without flow and particles they slowly starve.', link: 'species' },
+    { q: 'About how long do Bamboo Shrimp usually live in good care?', a: 'About 2 years, sometimes longer', w: ['About 2 months', 'About 10 years', 'About 25 years'], why: 'Treat each one as irreplaceable, since they are wild-caught.', link: 'breeding' },
+    { q: 'Whisker Shrimp sold as "ghost shrimp" are a problem because...', a: 'They are larger predators that hunt small shrimp', w: ['They need saltwater', 'They are always dead on arrival', 'They eat only plants'], why: 'Macrobrachium are often mislabeled. Check the claws.', link: 'compatibility' },
+    { q: 'A slow die-off of one or two shrimp a week usually means...', a: 'Unstable or drifting water (check GH, KH and pH trends)', w: ['Too many plants', 'Too much moss', 'They miss the store'], why: 'The Water Test Log charts help you spot slow drifts.', link: 'testlog' },
+    { q: 'Which is the safest way to deal with a pest snail boom?', a: 'Feed less and add assassin snails or remove by hand', w: ['Dose copper', 'Dose a fish dewormer heavily', 'Add salt'], why: 'Overfeeding fuels snail booms; copper kills shrimp too.', link: 'compatibility' },
+    { q: 'Pygmy corydoras are now placed in which genus?', a: 'Gastrodermus', w: ['Otocinclus', 'Danio', 'Betta'], why: 'Several small corydoras moved to Gastrodermus in recent revisions.', link: 'compatibility' }
+  ] }
+];
+var ss18Quiz = null;
+function ss18QuizLink(id) {
+  var p = null;
+  PAGES.some(function (x) { if (x.id === id) { p = x; return true; } return false; });
+  return p ? { href: '#' + id, label: p.title } : null;
+}
+
+// ── Water test log (tests live on each My Shelf tank) ──
+var SS18_PARAMS = [
+  { k: 'gh', label: 'GH', unit: 'dGH', ok: [4, 12], ideal: [6, 8], step: 0.5 },
+  { k: 'kh', label: 'KH', unit: 'dKH', ok: [1, 8], ideal: [2, 5], step: 0.5 },
+  { k: 'tds', label: 'TDS', unit: 'ppm', ok: [150, 300], ideal: [200, 250], step: 1 },
+  { k: 'ph', label: 'pH', unit: '', ok: [6.5, 8], ideal: [7, 7.6], step: 0.1 },
+  { k: 'temp', label: 'Temp', unit: '°F', ok: [65, 78], ideal: [68, 74], step: 0.5 },
+  { k: 'no3', label: 'Nitrate', unit: 'ppm', ok: [0, 20], ideal: [0, 10], step: 1 },
+  { k: 'nh3', label: 'Ammonia', unit: 'ppm', ok: [0, 0], ideal: [0, 0], step: 0.25 },
+  { k: 'no2', label: 'Nitrite', unit: 'ppm', ok: [0, 0], ideal: [0, 0], step: 0.25 }
+];
+function ss18Analyze(tank, tests) {
+  var w = [];
+  if (!tests.length) return w;
+  SS18_PARAMS.forEach(function (p) {
+    var last = BT.lastOf(tests, p.k);
+    if (!last) return;
+    var v = +last[p.k];
+    if (p.k === 'nh3' || p.k === 'no2') { if (v > 0) w.push({ level: 'warn', text: p.label + ' is ' + v + ' ppm on ' + last.date + '. Any reading above 0 is an emergency: do a water change with conditioned water and find the cause.' }); return; }
+    if (v < p.ok[0]) w.push({ level: 'warn', text: p.label + ' ' + v + (p.unit ? ' ' + p.unit : '') + ' on ' + last.date + ' is below the safe range (' + p.ok[0] + '–' + p.ok[1] + ').' + (p.k === 'gh' ? ' Low GH is the most common cause of failed molts.' : '') });
+    else if (v > p.ok[1]) w.push({ level: 'warn', text: p.label + ' ' + v + (p.unit ? ' ' + p.unit : '') + ' on ' + last.date + ' is above the safe range (' + p.ok[0] + '–' + p.ok[1] + ').' + (p.k === 'temp' ? ' Warm water holds less oxygen; add surface agitation and cool slowly.' : p.k === 'no3' ? ' Do a few small water changes.' : '') });
+  });
+  var sg = BT.slope(tests, 'gh', 42);
+  if (sg !== null && sg * 30 <= -1) w.push({ level: 'warn', text: 'GH has been falling by about ' + Math.abs(sg * 30).toFixed(1) + ' dGH a month over your recent tests. Check your remineralizer dose and that top-offs are not diluting it.' });
+  var st = BT.slope(tests, 'tds', 42);
+  if (st !== null && st * 30 >= 30) w.push({ level: 'warn', text: 'TDS is rising by about ' + Math.round(st * 30) + ' ppm a month. Top off with plain RO or dechlorinated water (not remineralized) and keep up small water changes.' });
+  var ph = tests.filter(function (x) { return x.ph != null && x.ph !== ''; }).slice(-4).map(function (x) { return +x.ph; });
+  if (ph.length >= 3 && Math.round((Math.max.apply(null, ph) - Math.min.apply(null, ph)) * 10) >= 6) w.push({ level: 'warn', text: 'pH has swung by ' + (Math.max.apply(null, ph) - Math.min.apply(null, ph)).toFixed(1) + ' across your last ' + ph.length + ' tests. Stability beats perfection: check KH, which buffers pH.' });
+  var last = tests[tests.length - 1];
+  var days = Math.round((Date.now() - Date.parse(last.date)) / 864e5);
+  if (days > 21) w.push({ level: 'info', text: 'Your last test for this tank was ' + days + ' days ago. Weekly tests are best until a tank is stable.' });
+  return w;
+}
+var ss18Log = null;
+
+// ── Dosing calculator ──
+// rate: grams (or mL) per liter per 1 unit raised; second: the other value it raises, per unit of the first.
+var SS18_PRODUCTS = [
+  { id: 'salty', name: 'Salty Shrimp GH/KH+ (powder)', param: 'GH', unit: 'dGH', perL: 2 / 10 / 6, out: 'g', also: { name: 'KH', ratio: 0.5 }, scoop: 2, note: 'Label: about 2 g (one level scoop) per 10 L raises RO water to about GH 6 and KH 3 (300 ± 50 µS). Good for Neocaridina.', def: [0, 7] },
+  { id: 'equil', name: 'Seachem Equilibrium (powder)', param: 'GH', unit: 'dGH', perL: 16 / 80 / 3, out: 'g', note: 'Label: 16 g (about 1 tablespoon) per 80 L raises GH by 3 dH. Adds no KH; mix in about 1 L of water first.', def: [0, 7] },
+  { id: 'soda', name: 'Baking soda (sodium bicarbonate)', param: 'KH', unit: 'dKH', perL: 0.030, out: 'g', tsp: 4.8, note: 'About 30 mg per liter raises KH by 1 dKH (chemistry, not a product label). Adds sodium and no GH. A level teaspoon is about 4.8 g. Raise KH slowly.', def: [0, 3] },
+  { id: 'prime', name: 'Seachem Prime (water conditioner)', param: 'flat', unit: '', perL: 5 / 189.3, out: 'mL', note: 'Label: 5 mL (one capful) per 200 L (50 US gal) of new water. Dose for the whole tank volume when you use tap water.', def: [0, 0] },
+  { id: 'custom', name: 'Custom (from your product label)', param: 'GH', unit: 'dGH', perL: 0, out: 'g', note: 'Enter what your label says: how much, for how much water, raises which value by how much.', def: [0, 7] }
+];
+var ss18Dose = null;
+function ss18DoseLoad() { ss18Dose = BT.load(SS18_DOSE_KEY, null) || { prod: 'salty', vol: 5, unit: 'gal', start: 0, target: 7, c: { amt: 2, per: 10, perUnit: 'L', rise: 6, param: 'GH', out: 'g' } }; }
+function ss18DoseSave() { BT.save(SS18_DOSE_KEY, ss18Dose); }
+function ss18DoseProd() { var p = SS18_PRODUCTS[0]; SS18_PRODUCTS.some(function (x) { if (x.id === ss18Dose.prod) { p = x; return true; } return false; }); return p; }
+function ss18DoseInit() {
+  var sel = document.getElementById('ss18DoseProd');
+  if (!sel) return;
+  ss18DoseLoad();
+  sel.innerHTML = SS18_PRODUCTS.map(function (p) { return '<option value="' + p.id + '">' + BT.esc(p.name) + '</option>'; }).join('');
+  sel.value = ss18Dose.prod;
+  document.getElementById('ss18DoseVol').value = ss18Dose.vol;
+  document.getElementById('ss18DoseUnit').value = ss18Dose.unit;
+  document.getElementById('ss18DoseStart').value = ss18Dose.start;
+  document.getElementById('ss18DoseTarget').value = ss18Dose.target;
+  var page = document.getElementById('page-dosing');
+  page.addEventListener('input', ss18DoseRead);
+  page.addEventListener('change', function (e) {
+    if (e.target.id === 'ss18DoseProd') {
+      ss18Dose.prod = e.target.value;
+      var p = ss18DoseProd();
+      ss18Dose.start = p.def[0]; ss18Dose.target = p.def[1];
+      document.getElementById('ss18DoseStart').value = p.def[0];
+      document.getElementById('ss18DoseTarget').value = p.def[1];
+    }
+    ss18DoseRead();
+  });
+  ss18DoseRender();
+}
+function ss18Num(id, d) { var el = document.getElementById(id); var v = el ? parseFloat(el.value) : NaN; return isNaN(v) ? d : v; }
+function ss18DoseRead(e) {
+  if (e && e.target && e.target.id === 'ss18DoseProd') return;
+  ss18Dose.vol = ss18Num('ss18DoseVol', 0);
+  ss18Dose.unit = document.getElementById('ss18DoseUnit').value;
+  ss18Dose.start = ss18Num('ss18DoseStart', 0);
+  ss18Dose.target = ss18Num('ss18DoseTarget', 0);
+  if (document.getElementById('ss18CAmt')) {
+    ss18Dose.c = { amt: ss18Num('ss18CAmt', 0), out: document.getElementById('ss18COut').value, per: ss18Num('ss18CPer', 0), perUnit: document.getElementById('ss18CPerU').value,
+      rise: ss18Num('ss18CRise', 0), param: document.getElementById('ss18CParam').value };
+  }
+  ss18DoseSave();
+  ss18DoseRender(true);
+}
+function ss18DoseRender(keepCustom) {
+  var p = ss18DoseProd(), c = ss18Dose.c;
+  var cbox = document.getElementById('ss18DoseCustom');
+  if (p.id === 'custom') {
+    if (!keepCustom || !document.getElementById('ss18CAmt')) {
+      cbox.innerHTML = '<div class="tool-row"><label class="tool-label" for="ss18CAmt">Label amount</label><div class="tool-input-group"><input class="tool-input" id="ss18CAmt" type="number" min="0" step="0.1" value="' + c.amt + '">' +
+        '<select class="tool-select" id="ss18COut" aria-label="Amount unit"><option value="g">g</option><option value="mL">mL</option></select></div></div>' +
+        '<div class="tool-row"><label class="tool-label" for="ss18CPer">per water volume</label><div class="tool-input-group"><input class="tool-input" id="ss18CPer" type="number" min="0.1" step="1" value="' + c.per + '">' +
+        '<select class="tool-select" id="ss18CPerU" aria-label="Per volume unit"><option value="L">liters</option><option value="gal">US gal</option></select></div></div>' +
+        '<div class="tool-row"><label class="tool-label" for="ss18CRise">raises</label><div class="tool-input-group"><input class="tool-input" id="ss18CRise" type="number" min="0.1" step="0.5" value="' + c.rise + '">' +
+        '<select class="tool-select" id="ss18CParam" aria-label="Which value"><option value="GH">dGH</option><option value="KH">dKH</option></select></div></div>';
+      document.getElementById('ss18COut').value = c.out; document.getElementById('ss18CPerU').value = c.perUnit; document.getElementById('ss18CParam').value = c.param;
+    }
+  } else cbox.innerHTML = '';
+  document.getElementById('ss18DoseNote').textContent = p.note;
+  var flat = p.param === 'flat';
+  document.getElementById('ss18DoseStartRow').style.display = flat ? 'none' : '';
+  document.getElementById('ss18DoseTargetRow').style.display = flat ? 'none' : '';
+  var unit = p.id === 'custom' ? (c.param === 'KH' ? 'dKH' : 'dGH') : p.unit;
+  document.getElementById('ss18DoseStartU').textContent = unit;
+  document.getElementById('ss18DoseTargetU').textContent = unit;
+  var L = ss18Dose.unit === 'gal' ? ss18Dose.vol * 3.785 : ss18Dose.vol;
+  var out = document.getElementById('ss18DoseResult');
+  if (!(L > 0)) { out.textContent = 'Enter the water volume.'; return; }
+  var rise = Math.max(0, ss18Dose.target - ss18Dose.start), perL = p.perL, outU = p.out;
+  if (p.id === 'custom') {
+    var perLiters = c.perUnit === 'gal' ? c.per * 3.785 : c.per;
+    perL = (c.amt > 0 && perLiters > 0 && c.rise > 0) ? c.amt / perLiters / c.rise : 0; outU = c.out;
+    if (!perL) { out.textContent = 'Enter the amount, water volume and rise from your label.'; return; }
+  }
+  var amt = flat ? perL * L : perL * L * rise;
+  if (!flat && rise <= 0) { out.textContent = 'Target already met: no dose needed.'; return; }
+  var txt = (amt < 10 ? amt.toFixed(2) : amt.toFixed(1)) + ' ' + outU + ' for ' + L.toFixed(1) + ' L (' + (L / 3.785).toFixed(1) + ' US gal)';
+  if (p.scoop) txt += ' · about ' + (amt / p.scoop).toFixed(1) + ' level scoops';
+  if (p.tsp) txt += ' · about ' + (amt / p.tsp).toFixed(2) + ' level tsp';
+  if (p.also && !flat) txt += ' · also raises ' + p.also.name + ' by about ' + (rise * p.also.ratio).toFixed(1);
+  if (!flat && rise > 3 && p.id !== 'salty' && p.id !== 'equil' && p.id !== 'custom') txt += ' · Large change: spread it over several water changes.';
+  out.textContent = txt;
+}
+
+// ── Photo check ──
+var ss18Photo = null;
+function ss18PhotoItems() {
+  return (typeof ssCards !== 'undefined' ? ssCards : []).map(function (c) { return { id: c.slug, name: c.name, sci: c.taxon || c.latin || '', kind: c.pageId }; });
+}
+function ss18PhotoLookup(it) {
+  var card = ssCardBySlug[it.id];
+  if (!card) return Promise.resolve({ status: 'missing', note: 'card not found' });
+  var ov = SS_PHOTO_OVERRIDES[card.slug];
+  if (ov && ov.src) return Promise.resolve({ status: 'ok', source: 'Built in', image: ov.src, credit: ov.credit || '', page: ov.link || '' });
+  if (!card.taxon) return Promise.resolve({ status: 'missing', note: 'group too broad for one photo' });
+  return ssEnsureBasic(card.taxon).then(function (rec) {
+    var ph = ssMainPhoto(card, rec);
+    if (!ph) return { status: 'missing', note: navigator.onLine ? 'no freely licensed photo found' : 'offline' };
+    var src = rec && rec.w && rec.w.src === ph.src ? 'Wikipedia' : 'iNaturalist';
+    return { status: 'ok', source: src, image: ph.src, credit: ph.credit || '', page: ph.page || '', note: card.form ? 'species photo; variety may differ' : '' };
+  });
+}
+function ss18OnPick(slug, pick) {
+  if (pick) SS_PHOTO_OVERRIDES[slug] = { src: pick.src, credit: pick.credit || '', link: pick.page || '' };
+  else delete SS_PHOTO_OVERRIDES[slug];
+  var card = ssCardBySlug[slug];
+  if (card && card.fig && typeof ssFillCardPhoto === 'function') { card.filled = false; try { ssFillCardPhoto(card); } catch (e) { /* card not ready */ } }
+}
+
+// ── Start and page hooks ──
+function ss18Init() {
+  ss18Quiz = new BT.Quiz({ key: SS18_QUIZ_KEY, app: 'The Shrimp Shelf', mount: 'ss18Quiz', levels: SS18_LEVELS, link: ss18QuizLink, bonusTitle: 'Golden Saddle', pass: 8, size: 10 });
+  ss18Quiz.render();
+  ss18Log = new BT.TestLog({ mount: 'ss18TestLog', app: 'shrimp-shelf', params: SS18_PARAMS, analyze: ss18Analyze,
+    tanks: function () { if (typeof ssShelfLoad === 'function' && !ssShelf) ssShelfLoad(); return ssShelf ? ssShelf.tanks : []; },
+    save: function () { if (typeof ssShelfSave === 'function') ssShelfSave(); },
+    emptyHtml: '<div class="info-card"><div class="info-card-title">Add a tank first</div><div class="info-card-body">Water tests are saved to your tanks in My Shelf. <button type="button" class="ss-link-btn" onclick="ssShelfOpen()">&#129424; Open My Shelf</button></div></div>' });
+  ss18Log.render();
+  ss18DoseInit();
+  ss18Photo = new BT.PhotoCheck({ mount: 'ss18PhotoCheck', app: 'shrimp-shelf', version: APP_VERSION, picksKey: SS18_PICKS_KEY, items: ss18PhotoItems, lookup: ss18PhotoLookup, onPick: ss18OnPick });
+  ss18Photo.render();
+  Array.prototype.forEach.call(document.querySelectorAll('.ss18-ver'), function (el) { el.textContent = APP_VERSION; });
+}
+function ss18OnPage(id) {
+  if (id === 'testlog' && ss18Log) { if (typeof ssShelfLoad === 'function') ssShelfLoad(); ss18Log.render(); }
+  if (id === 'quiz' && ss18Quiz) ss18Quiz.render();
+  if (id === 'help' && ss18Photo) ss18Photo.render();
+}
 </script>
 </body>
 </html>
