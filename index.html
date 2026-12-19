@@ -1363,6 +1363,26 @@ html[data-theme="dark"] .ss18-ok { background:#163a2a; color:#b5ecd0; }
 .ss18-src-note { font-size:0.8rem; color:var(--mid-text); }
 #ss18DoseResult { font-size:1rem; padding:0.6rem 0.85rem; margin:0.6rem 0 1rem; }
 </style>
+
+<style data-file="bt-bottom.css">
+/* Phone bottom bar (family standard, 19 Dec 2026): four main sections and Menu, phones and small tablets only */
+.bt-bottom{display:none}
+@media (max-width:768px){
+  .bt-bottom{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:180;height:calc(60px + env(safe-area-inset-bottom, 0px));padding:0 4px env(safe-area-inset-bottom, 0px);
+    background:linear-gradient(135deg,#0a1828,#0e2240);border-top:1px solid rgba(74,159,212,0.22);box-shadow:0 -4px 18px rgba(0,0,0,0.25);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+  .bt-bottom button{flex:1 1 0;min-width:0;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;margin:0;padding:6px 2px 4px;
+    border:0;background:transparent;color:#b9c9db;font-family:'DM Sans',sans-serif;font-size:0.7rem;font-weight:600;line-height:1.1;letter-spacing:0.01em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .bt-bottom .bt-bottom-ic{font-size:1.25rem;line-height:1}
+  .bt-bottom .bt-bottom-lb{max-width:100%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bt-bottom button.on{color:#ffffff}
+  .bt-bottom button.on::before{content:'';position:absolute;top:0;left:22%;right:22%;height:3px;border-radius:0 0 3px 3px;background:#7ec0e8}
+  .bt-bottom button:focus-visible{outline:2px solid #7ec0e8;outline-offset:-3px;border-radius:8px}
+  body{padding-bottom:calc(60px + env(safe-area-inset-bottom, 0px))}
+  .ss-cmp-tray{bottom:calc(60px + 0.6rem + env(safe-area-inset-bottom, 0px))}
+  .ss-cmp-tray:not(.show){transform:translate(-50%, calc(100% + 60px + 2rem));visibility:hidden}
+}
+@media print{.bt-bottom{display:none !important}}
+</style>
 </head>
 <body>
 <a class="bt-skip" href="#main" onclick="event.preventDefault();var m=document.getElementById('main');if(m){m.focus();m.scrollIntoView();}">Skip to content</a>
@@ -1604,7 +1624,7 @@ const PAGES = [
 <script>
 'use strict';
 
-var APP_VERSION = 'V1.8';
+var APP_VERSION = 'V1.9';
 
 // Keyboard: Enter or Space on items marked data-kb (sidebar items, the Naturals box on Feeding).
 document.addEventListener('keydown', function (e) {
@@ -7321,6 +7341,71 @@ function ss18OnPage(id) {
   if (id === 'quiz' && ss18Quiz) ss18Quiz.render();
   if (id === 'help' && ss18Photo) ss18Photo.render();
 }
+</script>
+
+<script data-file="bt-bottom.js">
+// Phone bottom bar (family standard, 19 Dec 2026). Four main sections and Menu; Menu opens the existing sidebar,
+// so every page stays one tap further away. The bar only shows on phones and small tablets (CSS); it marks the
+// current section by watching the sidebar's own active item, so it follows every way of changing pages.
+(function () {
+  var TABS = [
+    { key: 'home', icon: '🏠', label: 'Home', go: function () { navigateTo('welcome'); }, match: ['welcome'] },
+    { key: 'species', icon: '🔬', label: 'Species', go: function () { navigateTo('species'); }, match: ['species'] },
+    { key: 'water', icon: '💧', label: 'Water', go: function () { navigateTo('parameters'); }, match: ['parameters'] },
+    { key: 'shelf', icon: '🦐', label: 'My shelf', go: function () { ssShelfOpen(); }, match: [] },
+    { key: 'menu', icon: '\u2630', label: 'Menu', go: function () { openSidebar(); }, match: [], menu: true }
+  ];
+  function sideOpen() { try { return document.getElementById('sidebar').classList.contains('open'); } catch (e) { return false; } }
+  function current() {
+
+    var a = document.querySelector('#sidebar .nav-item.active');
+    if (!a) return '';
+    var id = a.getAttribute('data-id') || a.id || '';
+    for (var i = 0; i < TABS.length; i++) if (TABS[i].match.indexOf(id) >= 0) return TABS[i].key;
+    return '';
+  }
+  function sync() {
+    var bar = document.getElementById('btBottom'); if (!bar) return;
+    var cur = current(), open = sideOpen();
+    Array.prototype.forEach.call(bar.querySelectorAll('button[data-bb]'), function (b) {
+      var k = b.getAttribute('data-bb');
+      if (k === 'menu') { b.setAttribute('aria-expanded', open ? 'true' : 'false'); b.classList.toggle('on', open); return; }
+      var on = !open && k === cur;
+      b.classList.toggle('on', on);
+      if (on) b.setAttribute('aria-current', 'page'); else b.removeAttribute('aria-current');
+    });
+  }
+  function build() {
+    if (document.getElementById('btBottom')) return;
+    var nav = document.createElement('nav');
+    nav.id = 'btBottom'; nav.className = 'bt-bottom'; nav.setAttribute('aria-label', 'Main sections');
+    var h = '';
+    for (var i = 0; i < TABS.length; i++) {
+      var t = TABS[i];
+      h += '<button type="button" data-bb="' + t.key + '"' + (t.menu ? ' aria-haspopup="true" aria-expanded="false" aria-controls="sidebar"' : '') + '>' +
+        '<span class="bt-bottom-ic" aria-hidden="true">' + t.icon + '</span><span class="bt-bottom-lb">' + t.label + '</span></button>';
+    }
+    nav.innerHTML = h;
+    document.body.appendChild(nav);
+    nav.addEventListener('click', function (e) {
+      var b = e.target.closest ? e.target.closest('button[data-bb]') : null; if (!b) return;
+      var k = b.getAttribute('data-bb'), t = null;
+      for (var i = 0; i < TABS.length; i++) if (TABS[i].key === k) t = TABS[i];
+      if (!t) return;
+      if (!t.menu && t.match.length && k === current() && !sideOpen()) { window.scrollTo(0, 0); return; }
+      t.go(); setTimeout(sync, 0);
+    });
+    var side = document.getElementById('sidebar');
+    if (side && window.MutationObserver) new MutationObserver(sync).observe(side, { attributes: true, subtree: true, attributeFilter: ['class'] });
+    var watch = ['home-view', 'module-view'];
+    for (var w = 0; w < watch.length; w++) { var el = document.getElementById(watch[w]); if (el && window.MutationObserver) new MutationObserver(sync).observe(el, { attributes: true, attributeFilter: ['class'] }); }
+    window.addEventListener('hashchange', function () { setTimeout(sync, 0); });
+    sync();
+  }
+  window.btBottomSync = sync;
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function () { setTimeout(build, 0); });
+  else setTimeout(build, 0);
+})();
 </script>
 </body>
 </html>
